@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block title %}{% trans "Centro de Custo" %} — {{ cc }}{% endblock %}
+{% block content %}
+<div class="page-header">
+  <div class="page-header-left">
+    <h1><span class="material-icons-outlined">account_tree</span>CC: {{ cc }}</h1>
+    <div class="breadcrumb">
+      <a href="{% url 'dashboard:index' %}">{% trans "Dashboard" %}</a>
+      <span class="material-icons-outlined" style="font-size:14px;">chevron_right</span>
+      {% trans "Centro de Custo" %}
+    </div>
+  </div>
+</div>
+
+<div class="card">
+  <div class="card-header">
+    <div class="card-header-left">
+      <span class="material-icons-outlined">people_alt</span>{% trans "Colaboradores" %}
+    </div>
+    <span class="badge badge-info">{{ total }} {% trans "pessoa(s)" %}</span>
+  </div>
+  <div class="table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th>{% trans "Colaborador" %}</th>
+          <th>{% trans "Projeto" %}</th>
+          <th>{% trans "Cliente" %}</th>
+          <th>{% trans "Função" %}</th>
+          <th>{% trans "Início" %}</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for a in alocacoes %}
+        <tr>
+          <td>
+            <div class="user-row">
+              <div class="avatar avatar-sm avatar-blue">{{ a.id_colaborador.nome|first|upper }}</div>
+              <div class="user-row-info">
+                <span class="user-row-name">{{ a.id_colaborador.nome }}</span>
+                <span class="user-row-sub">{{ a.id_colaborador.cargo|default:"—" }}</span>
+              </div>
+            </div>
+          </td>
+          <td style="font-size:.8rem;font-weight:500;">{{ a.nome_proj }}</td>
+          <td style="font-size:.8rem;color:var(--gray-500);">{{ a.id_cliente.nome }}</td>
+          <td style="font-size:.8rem;">{{ a.funcao|default:"—" }}</td>
+          <td style="font-size:.8rem;color:var(--gray-500);">{{ a.dt_inicio|date:"d/m/Y" }}</td>
+          <td>
+            <a href="{% url 'colaboradores-detail' a.id_colaborador.pk %}" class="btn btn-icon btn-outline btn-sm">
+              <span class="material-icons-outlined">open_in_new</span>
+            </a>
+          </td>
+        </tr>
+        {% empty %}
+        <tr><td colspan="6" style="text-align:center;padding:2rem;color:var(--gray-400);">{% trans "Nenhum resultado." %}</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}

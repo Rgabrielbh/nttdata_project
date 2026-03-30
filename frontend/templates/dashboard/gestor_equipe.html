@@ -1,0 +1,109 @@
+{% extends "base.html" %}
+{% load i18n %}
+
+{% block title %}Equipe — {{ gestor.nome }}{% endblock %}
+
+{% block content %}
+<div class="page-header">
+  <div class="page-header-left">
+    <h1>
+      <span class="material-icons-outlined">supervisor_account</span>
+      {{ gestor.nome }}
+    </h1>
+    <div class="breadcrumb">
+      <a href="{% url 'dashboard:index' %}">{% trans "Dashboard" %}</a>
+      <span class="material-icons-outlined" style="font-size:14px;">chevron_right</span>
+      {% trans "Equipe do Gestor" %}
+    </div>
+  </div>
+  <div class="page-header-actions">
+    <span class="badge badge-role-{{ gestor.role }}">{{ gestor.get_role_display }}</span>
+    <a href="{% url 'colaboradores-detail' gestor.pk %}" class="btn btn-outline btn-sm">
+      <span class="material-icons-outlined" style="font-size:16px;">person</span>
+      {% trans "Ver perfil" %}
+    </a>
+  </div>
+</div>
+
+{# KPI rápido #}
+<div class="kpi-grid" style="margin-bottom:1rem;">
+  <div class="kpi-card blue">
+    <div class="kpi-top">
+      <div>
+        <div class="kpi-value">{{ total }}</div>
+        <div class="kpi-label">{% trans "Colaboradores na Equipe" %}</div>
+      </div>
+      <div class="kpi-icon-wrap blue"><span class="material-icons-outlined">people_alt</span></div>
+    </div>
+  </div>
+</div>
+
+{# Tabela da equipe #}
+<div class="card">
+  <div class="card-header">
+    <div class="card-header-left">
+      <span class="material-icons-outlined">groups</span>
+      {% trans "Membros da Equipe" %}
+    </div>
+  </div>
+  <div class="table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th>{% trans "Colaborador" %}</th>
+          <th>{% trans "Cargo" %}</th>
+          <th>{% trans "Cidade" %}</th>
+          <th>{% trans "Projetos Ativos" %}</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for item in equipe %}
+        <tr>
+          <td>
+            <div class="user-row">
+              <div class="avatar avatar-sm avatar-blue">{{ item.colaborador.nome|first|upper }}</div>
+              <div class="user-row-info">
+                <span class="user-row-name">{{ item.colaborador.nome }}</span>
+                <span class="user-row-sub">{{ item.colaborador.get_role_display }}</span>
+              </div>
+            </div>
+          </td>
+          <td style="font-size:.8rem;color:var(--gray-500);">{{ item.colaborador.cargo|default:"—" }}</td>
+          <td style="font-size:.8rem;color:var(--gray-500);">{{ item.colaborador.cidade|default:"—" }}</td>
+          <td>
+            {% if item.alocacoes %}
+              {% for a in item.alocacoes %}
+              <div style="font-size:.78rem;margin-bottom:.2rem;">
+                <span class="material-icons-outlined" style="font-size:12px;vertical-align:middle;color:var(--ntt-blue);">work_outline</span>
+                <a href="{% url 'projetos-detail' a.id_proj.pk %}" style="color:var(--ntt-blue);text-decoration:none;font-weight:500;">
+                  {{ a.nome_proj|truncatechars:30 }}
+                </a>
+                <span style="color:var(--gray-400);"> — {{ a.id_cliente.nome|truncatechars:20 }}</span>
+              </div>
+              {% endfor %}
+            {% else %}
+              <span style="font-size:.78rem;color:var(--gray-400);">{% trans "Sem alocação ativa" %}</span>
+            {% endif %}
+          </td>
+          <td>
+            <a href="{% url 'colaboradores-detail' item.colaborador.pk %}" class="btn btn-outline btn-sm">
+              <span class="material-icons-outlined" style="font-size:14px;">open_in_new</span>
+            </a>
+          </td>
+        </tr>
+        {% empty %}
+        <tr>
+          <td colspan="5">
+            <div class="empty-state">
+              <span class="material-icons-outlined">people</span>
+              <h3>{% trans "Nenhum colaborador nesta equipe." %}</h3>
+            </div>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+{% endblock %}

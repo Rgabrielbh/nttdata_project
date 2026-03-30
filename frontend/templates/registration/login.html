@@ -1,0 +1,342 @@
+{% extends "base_auth.html" %}
+{% load i18n static %}
+{% get_current_language as CURRENT_LANG %}
+
+{% block title %}{% trans "Login" %} — NTT Data{% endblock %}
+
+{% block extra_css %}
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body.auth-body {
+    background: linear-gradient(145deg, #0A0F1F 0%, #0A1628 50%, #071126 100%);
+    min-height: 100vh;
+    display: flex; align-items: center; justify-content: center;
+    padding: 1rem; position: relative; overflow: hidden;
+    font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  .particle {
+    position: absolute; background: rgba(0,163,224,.4);
+    border-radius: 50%; pointer-events: none;
+    animation: floatParticle linear infinite;
+  }
+  @keyframes floatParticle {
+    0%   { transform: translateY(100vh) rotate(0deg);   opacity: 0; }
+    10%  { opacity: 1; }
+    90%  { opacity: 1; }
+    100% { transform: translateY(-100vh) rotate(360deg); opacity: 0; }
+  }
+
+  .pulse-circle {
+    position: absolute; border-radius: 50%;
+    background: radial-gradient(circle, rgba(0,163,224,.15) 0%, transparent 70%);
+    animation: pulse 8s ease-in-out infinite; pointer-events: none;
+  }
+  .pulse-circle-1 { width:600px; height:600px; top:-300px; right:-200px; animation-delay:0s; }
+  .pulse-circle-2 { width:500px; height:500px; bottom:-250px; left:-150px; animation-delay:2s; }
+  .pulse-circle-3 { width:400px; height:400px; top:50%; left:50%;
+    animation: pulse3 8s ease-in-out 4s infinite; opacity:.3; }
+
+  @keyframes pulse  { 0%,100%{transform:scale(1);opacity:.3} 50%{transform:scale(1.2);opacity:.6} }
+  @keyframes pulse3 { 0%,100%{transform:translate(-50%,-50%) scale(1);opacity:.3}
+                      50%{transform:translate(-50%,-50%) scale(1.2);opacity:.6} }
+
+  .login-wrapper {
+    display: flex; width: 100%; max-width: 1200px; min-height: 640px;
+    background: rgba(10,22,40,.75); backdrop-filter: blur(20px);
+    border-radius: 32px; overflow: hidden;
+    box-shadow: 0 25px 50px -12px rgba(0,0,0,.5), 0 0 0 1px rgba(0,163,224,.2);
+    position: relative; z-index: 10;
+    animation: fadeInUp .6s ease-out;
+  }
+  @keyframes fadeInUp { from{opacity:0;transform:translateY(30px)} to{opacity:1;transform:translateY(0)} }
+
+  .login-left {
+    flex: 1.2;
+    background: linear-gradient(135deg, #0057A8 0%, #00A3E0 100%);
+    padding: 3rem; display: flex; flex-direction: column;
+    justify-content: space-between; position: relative; overflow: hidden;
+  }
+  .login-left::before {
+    content:''; position:absolute; inset:0;
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none'%3E%3Cg fill='%23fff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    opacity: .3; pointer-events: none;
+  }
+  .brand-section  { position:relative; z-index:2; }
+  .logo-container { display:flex; align-items:center; margin-bottom:2rem; }
+  .logo-container img { height:48px; width:auto; filter:brightness(0) invert(1); }
+  .hero-content   { position:relative; z-index:2; margin-top:auto; }
+
+  .hero-badge {
+    display:inline-block; background:rgba(255,255,255,.2); backdrop-filter:blur(10px);
+    padding:.5rem 1rem; border-radius:100px; font-size:.75rem;
+    color:white; margin-bottom:1.5rem; font-weight:500;
+  }
+  .hero-title { font-size:2.5rem; font-weight:800; color:white; line-height:1.2; margin-bottom:1rem; letter-spacing:-1px; }
+  .hero-title span { background:linear-gradient(135deg,#fff 0%,#E0F2FE 100%); -webkit-background-clip:text; background-clip:text; color:transparent; }
+  .hero-description { color:rgba(255,255,255,.9); font-size:.9375rem; line-height:1.6; margin-bottom:2rem; max-width:90%; }
+
+  .feature-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:1rem; margin-top:2rem; }
+  .feature-item { display:flex; align-items:center; gap:.75rem; color:white; font-size:.875rem; }
+  .feature-icon { width:32px; height:32px; background:rgba(255,255,255,.2); border-radius:10px; display:flex; align-items:center; justify-content:center; }
+  .feature-icon .material-icons-outlined { font-size:18px; }
+
+  .stats-container { margin-top:2rem; padding-top:1.5rem; border-top:1px solid rgba(255,255,255,.2); display:flex; gap:2rem; }
+  .stat-item   { flex:1; }
+  .stat-number { font-size:1.5rem; font-weight:700; color:white; }
+  .stat-label  { font-size:.7rem; color:rgba(255,255,255,.7); text-transform:uppercase; letter-spacing:.5px; }
+
+  .login-right {
+    flex: .9; background: white; padding: 3rem;
+    display: flex; flex-direction: column; justify-content: center; position: relative;
+  }
+
+  /* Seletor de idioma */
+  .language-selector {
+    position: absolute; top: 1.5rem; right: 1.5rem;
+    display: flex; gap: .5rem; z-index: 20;
+  }
+  .lang-btn {
+    background: transparent; border: 2px solid #E5E7EB;
+    border-radius: 12px; padding: .4rem; cursor: pointer;
+    transition: all .25s ease; display: flex; align-items: center; justify-content: center;
+    width: 44px; height: 44px; font-size: 22px; line-height: 1;
+  }
+  .lang-btn:hover { transform: translateY(-2px); border-color: #00A3E0; background: rgba(0,163,224,.05); }
+  .lang-btn.active {
+    border-color: #0057A8;
+    background: linear-gradient(135deg, #0057A8 0%, #00A3E0 100%);
+    box-shadow: 0 0 0 3px rgba(0,87,168,.2);
+  }
+
+  .welcome-section { margin-bottom:2rem; margin-top:1rem; }
+  .welcome-title { font-size:1.75rem; font-weight:700; background:linear-gradient(135deg,#0A1628 0%,#0057A8 100%); -webkit-background-clip:text; background-clip:text; color:transparent; margin-bottom:.5rem; }
+  .welcome-subtitle { color:#6B7280; font-size:.875rem; }
+
+  .form-group { margin-bottom:1.5rem; }
+  .form-label { display:block; font-size:.75rem; font-weight:600; color:#374151; margin-bottom:.5rem; text-transform:uppercase; letter-spacing:.5px; }
+
+  .input-wrapper { position:relative; }
+  .input-icon { position:absolute; left:1rem; top:50%; transform:translateY(-50%); color:#9CA3AF; }
+  .form-input {
+    width:100%; padding:.875rem 1rem .875rem 2.75rem;
+    border:2px solid #E5E7EB; border-radius:16px; font-size:.9375rem;
+    font-family:inherit; color:#111827; background:#F9FAFB; outline:none; transition:all .3s ease;
+  }
+  .form-input:focus { border-color:#00A3E0; background:white; box-shadow:0 0 0 4px rgba(0,163,224,.1); }
+
+  .password-toggle { position:absolute; right:1rem; top:50%; transform:translateY(-50%); background:none; border:none; cursor:pointer; color:#9CA3AF; display:flex; align-items:center; transition:color .2s; }
+  .password-toggle:hover { color:#0057A8; }
+
+  .form-options { display:flex; align-items:center; justify-content:space-between; margin-bottom:1.5rem; }
+  .checkbox-label { display:flex; align-items:center; gap:.5rem; cursor:pointer; font-size:.8125rem; color:#4B5563; }
+  .checkbox-label input { width:16px; height:16px; accent-color:#0057A8; cursor:pointer; }
+  .forgot-link { font-size:.8125rem; color:#0057A8; font-weight:600; text-decoration:none; }
+  .forgot-link:hover { color:#00A3E0; }
+
+  .submit-btn {
+    width:100%; padding:.875rem;
+    background:linear-gradient(135deg,#0057A8 0%,#00A3E0 100%);
+    color:white; border:none; border-radius:16px; font-size:.9375rem;
+    font-weight:600; font-family:inherit; cursor:pointer;
+    display:flex; align-items:center; justify-content:center; gap:.5rem;
+    transition:all .3s ease; position:relative; overflow:hidden;
+  }
+  .submit-btn::before { content:''; position:absolute; top:0; left:-100%; width:100%; height:100%; background:linear-gradient(90deg,transparent,rgba(255,255,255,.3),transparent); transition:left .5s; }
+  .submit-btn:hover::before { left:100%; }
+  .submit-btn:hover { transform:translateY(-2px); box-shadow:0 10px 25px -5px rgba(0,87,168,.4); }
+
+  .error-banner { background:#FEF2F2; border-left:4px solid #DC2626; border-radius:12px; padding:.75rem 1rem; margin-bottom:1.5rem; font-size:.8125rem; color:#991B1B; display:flex; align-items:center; gap:.5rem; }
+  .field-error  { font-size:.7rem; color:#DC2626; margin-top:.25rem; display:flex; align-items:center; gap:.25rem; }
+
+  #particles-container { position:fixed; inset:0; pointer-events:none; z-index:1; }
+
+  @media (max-width:768px) {
+    .login-left  { display:none; }
+    .login-right { flex:1; padding:2rem; }
+    .login-wrapper { max-width:450px; min-height:auto; }
+    .language-selector { top:1rem; right:1rem; }
+    .lang-btn { width:38px; height:38px; font-size:19px; }
+  }
+</style>
+{% endblock %}
+
+{% block auth_content %}
+<div id="particles-container"></div>
+<div class="pulse-circle pulse-circle-1"></div>
+<div class="pulse-circle pulse-circle-2"></div>
+<div class="pulse-circle pulse-circle-3"></div>
+
+<div class="login-wrapper">
+
+  <!-- Painel esquerdo -->
+  <div class="login-left">
+    <div class="brand-section">
+      <div class="logo-container">
+        <img src="{% static 'img/ntt_data_logo.png' %}" alt="NTT Data">
+      </div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="material-icons-outlined" style="font-size:14px;vertical-align:middle;">bolt</span>
+        {% trans "Plataforma Next-Gen" %}
+      </div>
+      <h1 class="hero-title">
+        {% trans "Gestão Inteligente" %}<br>
+        <span>{% trans "de Colaboradores" %}</span>
+      </h1>
+      <p class="hero-description">
+        {% trans "Plataforma centralizada para gestão de equipes, projetos e ativos com tecnologia de ponta e inteligência artificial." %}
+      </p>
+      <div class="feature-grid">
+        <div class="feature-item"><div class="feature-icon"><span class="material-icons-outlined">analytics</span></div><span>{% trans "Análise em tempo real" %}</span></div>
+        <div class="feature-item"><div class="feature-icon"><span class="material-icons-outlined">security</span></div><span>{% trans "Segurança empresarial" %}</span></div>
+        <div class="feature-item"><div class="feature-icon"><span class="material-icons-outlined">cloud_sync</span></div><span>{% trans "Sincronização em nuvem" %}</span></div>
+        <div class="feature-item"><div class="feature-icon"><span class="material-icons-outlined">smart_toy</span></div><span>{% trans "IA integrada" %}</span></div>
+      </div>
+      <div class="stats-container">
+        <div class="stat-item"><div class="stat-number">500+</div><div class="stat-label">{% trans "Clientes Ativos" %}</div></div>
+        <div class="stat-item"><div class="stat-number">98%</div><div class="stat-label">{% trans "Satisfação" %}</div></div>
+        <div class="stat-item"><div class="stat-number">24/7</div><div class="stat-label">{% trans "Suporte" %}</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Painel direito -->
+  <div class="login-right">
+
+    <!-- Seletor de idioma — next=/ para o cookie ser aplicado antes do redirect -->
+    <!--<div class="language-selector">
+      <form action="{% url 'set_language' %}" method="post" style="display:inline;">
+        {% csrf_token %}
+        <input type="hidden" name="next" value="/">
+        <input type="hidden" name="language" value="pt-br">
+        <button type="submit" id="btn-pt" class="lang-btn" title="Português (Brasil)">🇧🇷</button>
+      </form>
+      <form action="{% url 'set_language' %}" method="post" style="display:inline;">
+        {% csrf_token %}
+        <input type="hidden" name="next" value="/">
+        <input type="hidden" name="language" value="en">
+        <button type="submit" id="btn-en" class="lang-btn" title="English">🇺🇸</button>
+      </form>
+      <form action="{% url 'set_language' %}" method="post" style="display:inline;">
+        {% csrf_token %}
+        <input type="hidden" name="next" value="/">
+        <input type="hidden" name="language" value="es">
+        <button type="submit" id="btn-es" class="lang-btn" title="Español">🇪🇸</button>
+      </form>
+    </div>-->
+
+    <div class="welcome-section">
+      <h2 class="welcome-title">{% trans "Acessar plataforma" %}</h2>
+      <p class="welcome-subtitle">{% trans "Digite suas credenciais para continuar" %}</p>
+    </div>
+
+    <form method="post" novalidate>
+      {% csrf_token %}
+
+      <div class="form-group">
+        <label class="form-label" for="{{ form.username.id_for_label }}">{% trans "Usuário ou e-mail" %}</label>
+        <div class="input-wrapper">
+          <span class="input-icon material-icons-outlined">person_outline</span>
+          <input type="text"
+                 id="{{ form.username.id_for_label }}"
+                 name="{{ form.username.html_name }}"
+                 value="{{ form.username.value|default:'' }}"
+                 class="form-input"
+                 placeholder="usuario@empresa.com"
+                 autocomplete="username">
+        </div>
+        {% if form.username.errors %}
+          <div class="field-error"><span class="material-icons">error</span>{{ form.username.errors|join:", " }}</div>
+        {% endif %}
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="{{ form.password.id_for_label }}">{% trans "Senha" %}</label>
+        <div class="input-wrapper">
+          <span class="input-icon material-icons-outlined">lock_outline</span>
+          <input type="password"
+                 id="{{ form.password.id_for_label }}"
+                 name="{{ form.password.html_name }}"
+                 class="form-input"
+                 placeholder="••••••••"
+                 autocomplete="current-password">
+          <button type="button" id="togglePwd" class="password-toggle">
+            <span class="material-icons-outlined" id="eyeIcon">visibility</span>
+          </button>
+        </div>
+        {% if form.password.errors %}
+          <div class="field-error"><span class="material-icons">error</span>{{ form.password.errors|join:", " }}</div>
+        {% endif %}
+      </div>
+
+      {% if form.non_field_errors %}
+        <div class="error-banner">
+          <span class="material-icons">error_outline</span>
+          {{ form.non_field_errors|join:", " }}
+        </div>
+      {% endif %}
+
+      <div class="form-options">
+        <label class="checkbox-label">
+          <input type="checkbox"
+                 id="{{ form.remember_me.id_for_label }}"
+                 name="{{ form.remember_me.html_name }}"
+                 {% if form.remember_me.value %}checked{% endif %}>
+          {% trans "Manter conectado" %}
+        </label>
+        <a href="{% url 'password_reset' %}" class="forgot-link">{% trans "Esqueci minha senha" %}</a>
+      </div>
+
+      <button type="submit" class="submit-btn">
+        <span class="material-icons-outlined">login</span>
+        {% trans "Entrar" %}
+      </button>
+    </form>
+  </div>
+</div>
+
+<script>
+// ── Marca a bandeira ativa lendo o cookie django_language ─────────────────────
+(function () {
+  function getCookie(name) {
+    const match = document.cookie.match(new RegExp('(?:^|; )' + name.replace(/([.$?*|{}()[\]\\/+^])/g, '\\$1') + '=([^;]*)'));
+    return match ? decodeURIComponent(match[1]) : null;
+  }
+  const lang  = getCookie('django_language') || 'pt-br';
+  const map   = { 'pt-br': 'btn-pt', 'pt': 'btn-pt', 'en': 'btn-en', 'es': 'btn-es' };
+  const btnId = map[lang] || 'btn-pt';
+  const btn   = document.getElementById(btnId);
+  if (btn) btn.classList.add('active');
+})();
+
+// ── Toggle de senha ───────────────────────────────────────────────────────────
+const toggleBtn = document.getElementById('togglePwd');
+if (toggleBtn) {
+  toggleBtn.addEventListener('click', function () {
+    const pwd  = document.getElementById('{{ form.password.id_for_label }}');
+    const icon = document.getElementById('eyeIcon');
+    if (pwd.type === 'password') { pwd.type = 'text';     icon.textContent = 'visibility_off'; }
+    else                          { pwd.type = 'password'; icon.textContent = 'visibility'; }
+  });
+}
+
+// ── Partículas ────────────────────────────────────────────────────────────────
+(function () {
+  const container = document.getElementById('particles-container');
+  if (!container) return;
+  for (let i = 0; i < 50; i++) {
+    const p    = document.createElement('div');
+    p.className = 'particle';
+    const size  = Math.random() * 4 + 2;
+    p.style.cssText = `width:${size}px;height:${size}px;left:${Math.random()*100}%;`
+      + `animation-duration:${Math.random()*10+5}s;`
+      + `animation-delay:${Math.random()*5}s;`
+      + `opacity:${Math.random()*.5};`;
+    container.appendChild(p);
+  }
+})();
+</script>
+{% endblock %}

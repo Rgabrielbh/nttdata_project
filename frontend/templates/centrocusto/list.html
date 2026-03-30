@@ -1,0 +1,137 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block title %}{% trans "Centros de Custo" %} — NTT Data{% endblock %}
+{% block nav_centrocusto %}active{% endblock %}
+{% block content %}
+
+<div class="page-header">
+  <div class="page-header-left">
+    <h1><span class="material-icons-outlined">account_balance</span>{% trans "Centros de Custo" %}</h1>
+    <div class="breadcrumb">
+      <span class="material-icons-outlined" style="font-size:14px;">account_balance</span>
+      {% trans "Gestão de centros de custo" %}
+    </div>
+  </div>
+  <div class="page-header-actions">
+    {% if user.role in "diretor,gestor" %}
+    <a href="{% url 'centrocusto-create' %}" class="btn btn-primary">
+      <span class="material-icons-outlined">add</span>{% trans "Novo Centro de Custo" %}
+    </a>
+    {% endif %}
+  </div>
+</div>
+
+{# Filtro #}
+<div class="filter-bar" style="margin-bottom:1.25rem;">
+  <form method="get" style="display:contents;">
+    <div class="filter-group" style="flex:1;">
+      <label>{% trans "Buscar" %}</label>
+      <input type="text" name="q" value="{{ request.GET.q }}" class="form-control"
+             placeholder="{% trans 'Código ou descrição...' %}">
+    </div>
+    <button type="submit" class="btn btn-primary">
+      <span class="material-icons-outlined">search</span>{% trans "Buscar" %}
+    </button>
+    {% if request.GET.q %}
+    <a href="{% url 'centrocusto-list' %}" class="btn btn-outline">
+      <span class="material-icons-outlined">clear</span>{% trans "Limpar" %}
+    </a>
+    {% endif %}
+  </form>
+</div>
+
+<div class="card">
+  <div class="table-wrapper">
+    <table>
+      <thead>
+        <tr>
+          <th>{% trans "Código" %}</th>
+          <th>{% trans "Descrição" %}</th>
+          <th>{% trans "Cliente" %}</th>
+          <th>{% trans "Alocações Ativas" %}</th>
+          <th>{% trans "Status" %}</th>
+          <th style="text-align:right;">{% trans "Ações" %}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for cc in centros %}
+        <tr>
+          <td style="font-weight:700;color:var(--ntt-blue);">
+            <a href="{% url 'centrocusto-detail' cc.pk %}"
+               style="color:var(--ntt-blue);text-decoration:none;">{{ cc.codigo }}</a>
+          </td>
+          <td style="font-size:.875rem;">{{ cc.descricao|default:"—" }}</td>
+          <td style="font-size:.8rem;color:var(--gray-500);">{{ cc.cliente.nome|default:"—" }}</td>
+          <td>
+            <span class="badge badge-info">{{ cc.total_alocacoes_ativas }}</span>
+          </td>
+          <td>
+            {% if cc.ativo %}
+            <span class="badge badge-success">{% trans "Ativo" %}</span>
+            {% else %}
+            <span class="badge badge-secondary">{% trans "Inativo" %}</span>
+            {% endif %}
+          </td>
+          <td>
+            <div class="td-actions">
+              <a href="{% url 'centrocusto-detail' cc.pk %}"
+                 class="btn btn-icon btn-outline btn-sm" title="{% trans 'Detalhes' %}">
+                <span class="material-icons-outlined">visibility</span>
+              </a>
+              {% if user.role in "diretor,gestor" %}
+              <a href="{% url 'centrocusto-update' cc.pk %}"
+                 class="btn btn-icon btn-outline btn-sm" title="{% trans 'Editar' %}">
+                <span class="material-icons-outlined">edit</span>
+              </a>
+              <a href="{% url 'centrocusto-delete' cc.pk %}"
+                 class="btn btn-icon btn-sm"
+                 style="color:#dc2626;border:1px solid #fca5a5;border-radius:6px;"
+                 title="{% trans 'Excluir' %}">
+                <span class="material-icons-outlined">delete</span>
+              </a>
+              {% endif %}
+            </div>
+          </td>
+        </tr>
+        {% empty %}
+        <tr>
+          <td colspan="6">
+            <div class="empty-state">
+              <span class="material-icons-outlined">account_balance</span>
+              <h3>{% trans "Nenhum centro de custo encontrado." %}</h3>
+              {% if user.role in "diretor,gestor" %}
+              <a href="{% url 'centrocusto-create' %}" class="btn btn-primary" style="margin-top:.75rem;">
+                <span class="material-icons-outlined">add</span>{% trans "Cadastrar agora" %}
+              </a>
+              {% endif %}
+            </div>
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  {% if is_paginated %}
+  <div style="padding:.75rem 1.125rem;border-top:1px solid var(--gray-100);display:flex;align-items:center;justify-content:space-between;">
+    <span style="font-size:.8rem;color:var(--gray-400);">
+      {% trans "Página" %} {{ page_obj.number }} {% trans "de" %} {{ page_obj.paginator.num_pages }}
+    </span>
+    <div style="display:flex;gap:.35rem;">
+      {% if page_obj.has_previous %}
+      <a href="?page={{ page_obj.previous_page_number }}{% if request.GET.q %}&q={{ request.GET.q }}{% endif %}"
+         class="btn btn-outline btn-sm">
+        <span class="material-icons-outlined">chevron_left</span>
+      </a>
+      {% endif %}
+      {% if page_obj.has_next %}
+      <a href="?page={{ page_obj.next_page_number }}{% if request.GET.q %}&q={{ request.GET.q }}{% endif %}"
+         class="btn btn-outline btn-sm">
+        <span class="material-icons-outlined">chevron_right</span>
+      </a>
+      {% endif %}
+    </div>
+  </div>
+  {% endif %}
+</div>
+{% endblock %}

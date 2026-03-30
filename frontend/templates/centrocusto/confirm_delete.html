@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block title %}{% trans "Excluir" %} {{ cc.codigo }} — NTT Data{% endblock %}
+{% block nav_centrocusto %}active{% endblock %}
+{% block content %}
+
+<div class="page-header">
+  <div class="page-header-left">
+    <h1><span class="material-icons-outlined">delete</span>{% trans "Excluir Centro de Custo" %}</h1>
+    <div class="breadcrumb">
+      <a href="{% url 'centrocusto-list' %}" style="color:var(--gray-500);text-decoration:none;">
+        {% trans "Centros de Custo" %}
+      </a>
+      <span class="material-icons" style="font-size:14px;">chevron_right</span>
+      {% trans "Excluir" %}
+    </div>
+  </div>
+</div>
+
+<div class="card" style="max-width:520px;margin:0 auto;">
+  <div class="card-body" style="padding:2rem;">
+
+    <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1.5rem;">
+      <div style="width:52px;height:52px;border-radius:12px;background:#fef2f2;
+                  display:flex;align-items:center;justify-content:center;flex-shrink:0;">
+        <span class="material-icons-outlined" style="font-size:26px;color:#dc2626;">warning_amber</span>
+      </div>
+      <div>
+        <div style="font-size:1rem;font-weight:700;color:var(--gray-900);">{{ cc.codigo }}</div>
+        <div style="font-size:.875rem;color:var(--gray-500);">{{ cc.descricao|default:"—" }}</div>
+      </div>
+    </div>
+
+    <p style="font-size:.875rem;color:var(--gray-600);line-height:1.6;margin-bottom:1.5rem;">
+      {% trans "Tem certeza que deseja excluir este centro de custo? Esta ação não pode ser desfeita." %}
+    </p>
+
+    {% if cc.total_alocacoes_ativas > 0 %}
+    <div style="background:#FFF7ED;border:1px solid #FED7AA;border-radius:8px;
+                padding:.75rem 1rem;margin-bottom:1.5rem;font-size:.8125rem;color:#9A3412;
+                display:flex;align-items:center;gap:.5rem;">
+      <span class="material-icons-outlined" style="font-size:18px;flex-shrink:0;">info</span>
+      {% blocktrans with n=cc.total_alocacoes_ativas %}
+        Este centro de custo possui {{ n }} alocação(ões) ativa(s). As alocações não serão excluídas, mas perderão a referência ao código.
+      {% endblocktrans %}
+    </div>
+    {% endif %}
+
+    <form method="post" style="display:flex;gap:.5rem;">
+      {% csrf_token %}
+      <a href="{% url 'centrocusto-detail' cc.pk %}" class="btn btn-outline">
+        <span class="material-icons-outlined">arrow_back</span>{% trans "Cancelar" %}
+      </a>
+      <button type="submit" class="btn btn-sm"
+              style="background:#fef2f2;border:1px solid #fca5a5;color:#dc2626;">
+        <span class="material-icons-outlined" style="font-size:16px;">delete</span>
+        {% trans "Confirmar Exclusão" %}
+      </button>
+    </form>
+
+  </div>
+</div>
+{% endblock %}

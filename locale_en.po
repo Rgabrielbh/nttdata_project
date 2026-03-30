@@ -1,0 +1,2548 @@
+# NTT Data Gestão translations
+# Language: en
+msgid ""
+msgstr ""
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-03-26 16:24-0300\n"
+"Language: en\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: apps/centrocusto/models.py:7 apps/contratos/models.py:7
+msgid "código"
+msgstr ""
+
+#: apps/centrocusto/models.py:8 apps/contratos/models.py:8
+#: apps/projetos/models.py:8
+#, fuzzy
+#| msgid "Descrição"
+msgid "descrição"
+msgstr "Description"
+
+#: apps/centrocusto/models.py:13 apps/clientes/models.py:20
+#: apps/contratos/models.py:11 apps/notebooks/models.py:55
+#: apps/projetos/models.py:11 apps/projetos/models.py:56
+#: apps/projetos/models.py:94
+#, fuzzy
+#| msgid "Cliente"
+msgid "cliente"
+msgstr "Client"
+
+#: apps/centrocusto/models.py:15 apps/notebooks/models.py:19
+#: apps/projetos/models.py:29
+#, fuzzy
+#| msgid "Inativo"
+msgid "ativo"
+msgstr "Inactive"
+
+#: apps/centrocusto/models.py:20 apps/projetos/models.py:101
+#, fuzzy
+#| msgid "Centro de Custo"
+msgid "centro de custo"
+msgstr "Cost Center"
+
+#: apps/centrocusto/models.py:21
+#, fuzzy
+#| msgid "Centro de Custo"
+msgid "centros de custo"
+msgstr "Cost Center"
+
+#: apps/centrocusto/views_frontend.py:47
+#: frontend/templates/centrodecusto/centrocusto_list.html:18
+#, fuzzy
+#| msgid "Centro de Custo"
+msgid "Novo Centro de Custo"
+msgstr "Cost Center"
+
+#: apps/centrocusto/views_frontend.py:47 apps/clientes/views_frontend.py:29
+#: apps/colaboradores/views_frontend.py:146 apps/contratos/views_frontend.py:37
+#: apps/contratos/views_frontend.py:57 apps/notebooks/views_frontend.py:32
+#: apps/projetos/views_frontend.py:33 apps/usuarios/views.py:54
+#: apps/usuarios/views.py:66 frontend/templates/registration/register.html:95
+msgid "Cadastrar"
+msgstr "Register"
+
+#: apps/centrocusto/views_frontend.py:50
+#, fuzzy
+#| msgid "Centro de Custo"
+msgid "Centro de custo cadastrado."
+msgstr "Cost Center"
+
+#: apps/centrocusto/views_frontend.py:58
+#, fuzzy
+#| msgid "Centro de Custo"
+msgid "Editar Centro de Custo"
+msgstr "Cost Center"
+
+#: apps/centrocusto/views_frontend.py:58 apps/clientes/views_frontend.py:35
+#: apps/colaboradores/views_frontend.py:157 apps/contratos/views_frontend.py:43
+#: apps/contratos/views_frontend.py:78 apps/notebooks/views_frontend.py:38
+#: apps/projetos/views_frontend.py:39 apps/usuarios/views.py:79
+#: apps/usuarios/views.py:93 frontend/templates/contratos/form.html:301
+#: frontend/templates/registration/change_password.html:37
+msgid "Salvar"
+msgstr "Save"
+
+#: apps/centrocusto/views_frontend.py:64
+#, fuzzy
+#| msgid "Centro de Custo"
+msgid "Centro de custo atualizado."
+msgstr "Cost Center"
+
+#: apps/centrocusto/views_frontend.py:75
+#, fuzzy
+#| msgid "Centro de Custo"
+msgid "Centro de custo removido."
+msgstr "Cost Center"
+
+#: apps/clientes/apps.py:7 frontend/templates/base.html:148
+#: frontend/templates/clientes/detail.html:9
+#: frontend/templates/clientes/list.html:3
+#: frontend/templates/clientes/list.html:8
+msgid "Clientes"
+msgstr "Clients"
+
+#: apps/clientes/models.py:8
+msgid "CNPJ inválido. Use o formato XX.XXX.XXX/XXXX-XX."
+msgstr ""
+
+#: apps/clientes/models.py:13
+msgid "CNPJ"
+msgstr ""
+
+#: apps/clientes/models.py:14
+msgid "nome"
+msgstr ""
+
+#: apps/clientes/models.py:15
+#, fuzzy
+#| msgid "Responsável"
+msgid "responsável NTT Data"
+msgstr "Responsible"
+
+#: apps/clientes/models.py:21
+#, fuzzy
+#| msgid "Clientes"
+msgid "clientes"
+msgstr "Clients"
+
+#: apps/clientes/views_frontend.py:29 frontend/templates/clientes/list.html:12
+msgid "Novo Cliente"
+msgstr "New Client"
+
+#: apps/clientes/views_frontend.py:31
+msgid "Cliente cadastrado."
+msgstr ""
+
+#: apps/clientes/views_frontend.py:35
+msgid "Editar Cliente"
+msgstr "Edit Client"
+
+#: apps/clientes/views_frontend.py:38
+msgid "Cliente atualizado."
+msgstr ""
+
+#: apps/clientes/views_frontend.py:43
+msgid "Cliente removido."
+msgstr ""
+
+#: apps/colaboradores/admin.py:14
+#, fuzzy
+#| msgid "Informações"
+msgid "Informações pessoais"
+msgstr "Information"
+
+#: apps/colaboradores/admin.py:15
+#, fuzzy
+#| msgid "Dados Profissionais"
+msgid "Dados profissionais"
+msgstr "Professional Data"
+
+#: apps/colaboradores/admin.py:16
+msgid "Hierarquia"
+msgstr ""
+
+#: apps/colaboradores/admin.py:17 frontend/templates/usuarios/list.html:85
+msgid "Acesso"
+msgstr "Access"
+
+#: apps/colaboradores/admin.py:18
+msgid "Datas"
+msgstr ""
+
+#: apps/colaboradores/apps.py:7 frontend/templates/base.html:137
+#: frontend/templates/colaboradores/detail.html:10
+#: frontend/templates/colaboradores/list.html:3
+#: frontend/templates/colaboradores/list.html:8
+#: frontend/templates/dashboard/centro_custo.html:19
+#: frontend/templates/dashboard/index.html:411
+#: frontend/templates/relatorios/index.html:19
+#: frontend/templates/timeline/colaborador.html:165
+#: frontend/templates/timeline/index.html:21
+msgid "Colaboradores"
+msgstr "Employees"
+
+#: apps/colaboradores/forms.py:10 apps/colaboradores/forms.py:11
+#: apps/colaboradores/serializers.py:9
+#: frontend/templates/registration/login.html:243
+msgid "Usuário ou e-mail"
+msgstr "Username or email"
+
+#: apps/colaboradores/forms.py:14 apps/colaboradores/forms.py:15
+#: frontend/templates/registration/login.html:260
+#: frontend/templates/registration/register.html:72
+#: frontend/templates/usuarios/form.html:67
+msgid "Senha"
+msgstr "Password"
+
+#: apps/colaboradores/forms.py:17
+#: frontend/templates/registration/login.html:291
+msgid "Manter conectado"
+msgstr "Keep me signed in"
+
+#: apps/colaboradores/forms.py:32
+#: frontend/templates/registration/register.html:20
+#: frontend/templates/usuarios/form.html:35
+msgid "Nome completo"
+msgstr "Full name"
+
+#: apps/colaboradores/forms.py:34
+#: frontend/templates/registration/register.html:30
+#: frontend/templates/usuarios/confirm_delete.html:29
+#: frontend/templates/usuarios/form.html:45
+msgid "E-mail"
+msgstr "E-mail"
+
+#: apps/colaboradores/forms.py:35
+#: frontend/templates/registration/register.html:35
+msgid "Perfil de acesso"
+msgstr "Access profile"
+
+#: apps/colaboradores/forms.py:37
+#: frontend/templates/colaboradores/detail.html:69
+#: frontend/templates/registration/register.html:40
+#: frontend/templates/usuarios/form.html:90
+msgid "Matrícula"
+msgstr "Employee ID"
+
+#: apps/colaboradores/forms.py:39
+#: frontend/templates/colaboradores/detail.html:81
+#: frontend/templates/dashboard/gestor_equipe.html:54
+#: frontend/templates/dashboard/index.html:290
+#: frontend/templates/registration/register.html:44
+#: frontend/templates/usuarios/form.html:98
+#: frontend/templates/usuarios/list.html:83
+msgid "Cargo"
+msgstr "Position"
+
+#: apps/colaboradores/forms.py:41
+#: frontend/templates/centrodecusto/centrocusto_detail.html:91
+#: frontend/templates/colaboradores/detail.html:82
+#: frontend/templates/colaboradores/detail.html:106
+#: frontend/templates/dashboard/centro_custo.html:30
+#: frontend/templates/projetos/detail.html:151
+#: frontend/templates/registration/register.html:48
+#: frontend/templates/usuarios/form.html:102
+msgid "Função"
+msgstr "Role"
+
+#: apps/colaboradores/forms.py:43
+#: frontend/templates/dashboard/gestor_equipe.html:55
+#: frontend/templates/registration/register.html:56
+#: frontend/templates/usuarios/form.html:114
+msgid "Cidade"
+msgstr "City"
+
+#: apps/colaboradores/forms.py:45
+#: frontend/templates/registration/register.html:60
+#: frontend/templates/usuarios/form.html:118
+msgid "Estado"
+msgstr "State"
+
+#: apps/colaboradores/forms.py:47
+#: frontend/templates/registration/register.html:52
+#: frontend/templates/usuarios/form.html:106
+msgid "Telefone"
+msgstr "Phone"
+
+#: apps/colaboradores/forms.py:49
+#: frontend/templates/registration/register.html:64
+#: frontend/templates/usuarios/form.html:110
+msgid "Data de admissão"
+msgstr "Hire date"
+
+#: apps/colaboradores/forms.py:52
+#: frontend/templates/registration/register.html:68
+#: frontend/templates/usuarios/form.html:94
+msgid "Gestor direto"
+msgstr "Direct manager"
+
+#: apps/colaboradores/forms.py:71
+msgid "Este e-mail já está cadastrado."
+msgstr ""
+
+#: apps/colaboradores/models.py:8
+msgid "Diretor"
+msgstr "Director"
+
+#: apps/colaboradores/models.py:9 frontend/templates/clientes/detail.html:33
+#: frontend/templates/colaboradores/detail.html:88
+#: frontend/templates/projetos/detail.html:102
+#: frontend/templates/projetos/detail.html:222
+#: frontend/templates/projetos/list.html:30
+msgid "Gestor"
+msgstr "Manager"
+
+#: apps/colaboradores/models.py:10
+#, fuzzy
+#| msgid "Gestores do Projeto"
+msgid "Gerente de Projeto"
+msgstr "Project Managers"
+
+#: apps/colaboradores/models.py:11
+msgid "Operador"
+msgstr "Operator"
+
+#: apps/colaboradores/models.py:15
+#: frontend/templates/centrodecusto/centrocusto_detail.html:46
+#: frontend/templates/centrodecusto/centrocusto_list.html:70
+#: frontend/templates/colaboradores/detail.html:40
+#: frontend/templates/colaboradores/list.html:81
+#: frontend/templates/contratos/detail.html:188
+#: frontend/templates/notebooks/detail.html:38
+#: frontend/templates/notebooks/list.html:45
+#: frontend/templates/projetos/detail.html:39
+#: frontend/templates/timeline/colaborador.html:479
+#: frontend/templates/timeline/colaborador.html:530
+#: frontend/templates/usuarios/list.html:54
+#: frontend/templates/usuarios/list.html:105
+msgid "Ativo"
+msgstr "Active"
+
+#: apps/colaboradores/models.py:16
+#: frontend/templates/centrodecusto/centrocusto_detail.html:48
+#: frontend/templates/centrodecusto/centrocusto_list.html:72
+#: frontend/templates/colaboradores/detail.html:42
+#: frontend/templates/colaboradores/list.html:82
+#: frontend/templates/notebooks/detail.html:40
+#: frontend/templates/notebooks/list.html:45
+#: frontend/templates/usuarios/list.html:55
+#: frontend/templates/usuarios/list.html:107
+msgid "Inativo"
+msgstr "Inactive"
+
+#: apps/colaboradores/models.py:17
+#: frontend/templates/colaboradores/detail.html:44
+#: frontend/templates/colaboradores/list.html:83
+#: frontend/templates/usuarios/list.html:56
+#: frontend/templates/usuarios/list.html:109
+msgid "Afastado"
+msgstr "On Leave"
+
+#: apps/colaboradores/models.py:20
+msgid "Telefone inválido."
+msgstr ""
+
+#: apps/colaboradores/models.py:28
+#, fuzzy
+#| msgid "E-mail"
+msgid "e-mail"
+msgstr "E-mail"
+
+#: apps/colaboradores/models.py:29
+#, fuzzy
+#| msgid "Nome completo"
+msgid "nome completo"
+msgstr "Full name"
+
+#: apps/colaboradores/models.py:30
+#, fuzzy
+#| msgid "Matrícula"
+msgid "matrícula"
+msgstr "Employee ID"
+
+#: apps/colaboradores/models.py:31
+#, fuzzy
+#| msgid "Descrição"
+msgid "posição"
+msgstr "Description"
+
+#: apps/colaboradores/models.py:32
+#, fuzzy
+#| msgid "Descrição"
+msgid "requisição"
+msgstr "Description"
+
+#: apps/colaboradores/models.py:33
+#, fuzzy
+#| msgid "Cargo"
+msgid "cargo"
+msgstr "Position"
+
+#: apps/colaboradores/models.py:34 apps/projetos/models.py:103
+#, fuzzy
+#| msgid "Função"
+msgid "função"
+msgstr "Role"
+
+#: apps/colaboradores/models.py:35
+#, fuzzy
+#| msgid "Telefone"
+msgid "telefone"
+msgstr "Phone"
+
+#: apps/colaboradores/models.py:36
+#, fuzzy
+#| msgid "Cidade"
+msgid "cidade"
+msgstr "City"
+
+#: apps/colaboradores/models.py:37
+#, fuzzy
+#| msgid "Estado"
+msgid "estado"
+msgstr "State"
+
+#: apps/colaboradores/models.py:38
+msgid "local do escritório"
+msgstr ""
+
+#: apps/colaboradores/models.py:39
+#, fuzzy
+#| msgid "Data de admissão"
+msgid "data de admissão"
+msgstr "Hire date"
+
+#: apps/colaboradores/models.py:40
+#, fuzzy
+#| msgid "Data de admissão"
+msgid "data de demissão"
+msgstr "Hire date"
+
+#: apps/colaboradores/models.py:41
+#, fuzzy
+#| msgid "Usuário"
+msgid "salário"
+msgstr "Username"
+
+#: apps/colaboradores/models.py:42
+msgid "cód. gestor superior"
+msgstr ""
+
+#: apps/colaboradores/models.py:43
+msgid "cód. gestor"
+msgstr ""
+
+#: apps/colaboradores/models.py:44
+msgid "nome do gestor"
+msgstr ""
+
+#: apps/colaboradores/models.py:47
+#, fuzzy
+#| msgid "Gestor direto"
+msgid "gestor direto"
+msgstr "Direct manager"
+
+#: apps/colaboradores/models.py:49
+#, fuzzy
+#| msgid "Status"
+msgid "status"
+msgstr "Status"
+
+#: apps/colaboradores/models.py:50
+#, fuzzy
+#| msgid "Perfil"
+msgid "perfil"
+msgstr "Profile"
+
+#: apps/colaboradores/models.py:51
+msgid "foto"
+msgstr ""
+
+#: apps/colaboradores/models.py:56 apps/projetos/models.py:64
+#: apps/projetos/models.py:98 apps/projetos/models.py:178
+#, fuzzy
+#| msgid "Colaborador"
+msgid "colaborador"
+msgstr "Employee"
+
+#: apps/colaboradores/models.py:57
+#, fuzzy
+#| msgid "Colaboradores"
+msgid "colaboradores"
+msgstr "Employees"
+
+#: apps/colaboradores/serializers.py:23
+msgid "Credenciais inválidas."
+msgstr ""
+
+#: apps/colaboradores/serializers.py:25
+msgid "Conta desativada."
+msgstr ""
+
+#: apps/colaboradores/serializers.py:42 apps/colaboradores/serializers.py:65
+#, fuzzy
+#| msgid "As senhas não coincidem."
+msgid "Senhas não coincidem."
+msgstr "Passwords do not match."
+
+#: apps/colaboradores/serializers.py:60
+msgid "Senha atual incorreta."
+msgstr ""
+
+#: apps/colaboradores/views_auth.py:34
+msgid "Campo 'refresh' obrigatório."
+msgstr ""
+
+#: apps/colaboradores/views_auth.py:39
+msgid "Logout realizado."
+msgstr ""
+
+#: apps/colaboradores/views_auth.py:48
+msgid "Apenas Gestores ou Diretores podem criar colaboradores."
+msgstr ""
+
+#: apps/colaboradores/views_auth.py:57
+#, fuzzy
+#| msgid "Colaboradores Alocados"
+msgid "Colaborador criado."
+msgstr "Allocated Employees"
+
+#: apps/colaboradores/views_auth.py:79
+msgid "Senha alterada."
+msgstr ""
+
+#: apps/colaboradores/views_frontend.py:18
+msgid "Acesso negado. Apenas Gestores e Diretores."
+msgstr ""
+
+#: apps/colaboradores/views_frontend.py:37
+#, python-format
+msgid "Bem-vindo(a), %(nome)s!"
+msgstr ""
+
+#: apps/colaboradores/views_frontend.py:45
+msgid "Sessão encerrada."
+msgstr ""
+
+#: apps/colaboradores/views_frontend.py:62
+#, fuzzy, python-format
+#| msgid "Colaboradores encontrados"
+msgid "Colaborador %(nome)s criado com sucesso."
+msgstr "Employees found"
+
+#: apps/colaboradores/views_frontend.py:78
+msgid "Perfil atualizado."
+msgstr ""
+
+#: apps/colaboradores/views_frontend.py:93
+msgid "Senha alterada com sucesso."
+msgstr ""
+
+#: apps/colaboradores/views_frontend.py:146
+#: frontend/templates/colaboradores/list.html:14
+msgid "Novo Colaborador"
+msgstr "New Employee"
+
+#: apps/colaboradores/views_frontend.py:149
+#, fuzzy
+#| msgid "Colaboradores encontrados"
+msgid "Colaborador criado com sucesso."
+msgstr "Employees found"
+
+#: apps/colaboradores/views_frontend.py:157
+#, fuzzy
+#| msgid "Cadastrar Colaborador"
+msgid "Editar Colaborador"
+msgstr "Register Employee"
+
+#: apps/colaboradores/views_frontend.py:163
+#, fuzzy
+#| msgid "Colaboradores Alocados"
+msgid "Colaborador atualizado."
+msgstr "Allocated Employees"
+
+#: apps/colaboradores/views_frontend.py:174
+#, fuzzy
+#| msgid "Colaboradores"
+msgid "Colaborador removido."
+msgstr "Employees"
+
+#: apps/contratos/apps.py:7 frontend/templates/base.html:151
+#: frontend/templates/clientes/detail.html:56
+#: frontend/templates/contratos/detail.html:11
+#: frontend/templates/contratos/list.html:3
+#: frontend/templates/contratos/list.html:8
+msgid "Contratos"
+msgstr "Contracts"
+
+#: apps/contratos/models.py:13
+msgid "FTE (Full-Time Equivalent)"
+msgstr ""
+
+#: apps/contratos/models.py:14 apps/notebooks/models.py:58
+#: apps/projetos/models.py:21 apps/projetos/models.py:104
+#: apps/projetos/models.py:188
+#, fuzzy
+#| msgid "Data de admissão"
+msgid "data de início"
+msgstr "Hire date"
+
+#: apps/contratos/models.py:15 apps/notebooks/models.py:59
+#: apps/projetos/models.py:22 apps/projetos/models.py:105
+#: apps/projetos/models.py:189
+#, fuzzy
+#| msgid "Data de admissão"
+msgid "data de término"
+msgstr "Hire date"
+
+#: apps/contratos/models.py:16
+#, fuzzy
+#| msgid "Renovável"
+msgid "renovável"
+msgstr "Renewable"
+
+#: apps/contratos/models.py:17 frontend/templates/contratos/detail.html:83
+msgid "OV anterior"
+msgstr "Previous OV"
+
+#: apps/contratos/models.py:18 apps/projetos/models.py:108
+#, fuzzy
+#| msgid "Responsável"
+msgid "responsável do cliente"
+msgstr "Responsible"
+
+#: apps/contratos/models.py:19
+#, fuzzy
+#| msgid "Contrato pendente"
+msgid "contato pré-vendas"
+msgstr "Pending contract"
+
+#: apps/contratos/models.py:20
+msgid "gerente de conta"
+msgstr ""
+
+#: apps/contratos/models.py:25 apps/contratos/models.py:46
+#: apps/projetos/models.py:15
+#, fuzzy
+#| msgid "Contrato"
+msgid "contrato"
+msgstr "Contract"
+
+#: apps/contratos/models.py:26
+#, fuzzy
+#| msgid "Contratos"
+msgid "contratos"
+msgstr "Contracts"
+
+#: apps/contratos/models.py:48
+#, fuzzy
+#| msgid "Descrição"
+msgid "nome/descrição"
+msgstr "Description"
+
+#: apps/contratos/models.py:49
+msgid "arquivo"
+msgstr ""
+
+#: apps/contratos/models.py:53
+msgid "anexo PCT"
+msgstr ""
+
+#: apps/contratos/models.py:54
+msgid "anexos PCT"
+msgstr ""
+
+#: apps/contratos/views_frontend.py:37 apps/contratos/views_frontend.py:57
+#: frontend/templates/contratos/list.html:12
+msgid "Novo Contrato"
+msgstr "New Contract"
+
+#: apps/contratos/views_frontend.py:39 apps/contratos/views_frontend.py:71
+#, fuzzy
+#| msgid "Contratos"
+msgid "Contrato cadastrado."
+msgstr "Contracts"
+
+#: apps/contratos/views_frontend.py:43 apps/contratos/views_frontend.py:78
+msgid "Editar Contrato"
+msgstr "Edit Contract"
+
+#: apps/contratos/views_frontend.py:46 apps/contratos/views_frontend.py:96
+msgid "Contrato atualizado."
+msgstr ""
+
+#: apps/contratos/views_frontend.py:51
+#, fuzzy
+#| msgid "Contrato pendente"
+msgid "Contrato removido."
+msgstr "Pending contract"
+
+#: apps/core/apps.py:7
+msgid "Core"
+msgstr ""
+
+#: apps/dashboard/apps.py:7 frontend/templates/base.html:130
+#: frontend/templates/dashboard/centro_custo.html:9
+#: frontend/templates/dashboard/gestor_equipe.html:14
+#: frontend/templates/dashboard/index.html:4
+#: frontend/templates/dashboard/index.html:10
+msgid "Dashboard"
+msgstr "Dashboard"
+
+#: apps/notebooks/models.py:6
+#, fuzzy
+#| msgid "Nº de Série"
+msgid "número de série"
+msgstr "Serial No."
+
+#: apps/notebooks/models.py:7
+msgid "é da NTT Data"
+msgstr ""
+
+#: apps/notebooks/models.py:8
+#, fuzzy
+#| msgid "Patrimônio NTT"
+msgid "patrimônio NTT"
+msgstr "NTT Asset"
+
+#: apps/notebooks/models.py:9
+#, fuzzy
+#| msgid "Dados do Cliente"
+msgid "é do cliente"
+msgstr "Client Data"
+
+#: apps/notebooks/models.py:10
+#, fuzzy
+#| msgid "Patrimônio Cliente"
+msgid "patrimônio cliente"
+msgstr "Client Asset"
+
+#: apps/notebooks/models.py:11 apps/notebooks/models.py:57
+#, fuzzy
+#| msgid "Localização"
+msgid "localização"
+msgstr "Location"
+
+#: apps/notebooks/models.py:15 apps/notebooks/models.py:50
+#, fuzzy
+#| msgid "Responsável"
+msgid "responsável"
+msgstr "Responsible"
+
+#: apps/notebooks/models.py:17
+#, fuzzy
+#| msgid "Modelo"
+msgid "modelo"
+msgstr "Model"
+
+#: apps/notebooks/models.py:18
+#, fuzzy
+#| msgid "Marca"
+msgid "marca"
+msgstr "Brand"
+
+#: apps/notebooks/models.py:20
+#, fuzzy
+#| msgid "Observações"
+msgid "observações"
+msgstr "Notes"
+
+#: apps/notebooks/models.py:25 apps/notebooks/models.py:45
+#, fuzzy
+#| msgid "Notebook"
+msgid "notebook"
+msgstr "Notebook"
+
+#: apps/notebooks/models.py:26
+#, fuzzy
+#| msgid "Notebooks"
+msgid "notebooks"
+msgstr "Notebooks"
+
+#: apps/notebooks/models.py:60 apps/projetos/models.py:190
+#, fuzzy
+#| msgid "Observações"
+msgid "observação"
+msgstr "Notes"
+
+#: apps/notebooks/models.py:64
+#, fuzzy
+#| msgid "Relatório de Notebooks"
+msgid "histórico de notebook"
+msgstr "Notebooks Report"
+
+#: apps/notebooks/models.py:65
+#, fuzzy
+#| msgid "Relatório de Notebooks"
+msgid "históricos de notebooks"
+msgstr "Notebooks Report"
+
+#: apps/notebooks/views_frontend.py:32
+#: frontend/templates/notebooks/list.html:12
+msgid "Novo Notebook"
+msgstr "New Notebook"
+
+#: apps/notebooks/views_frontend.py:34
+#, fuzzy
+#| msgid "Notebooks"
+msgid "Notebook cadastrado."
+msgstr "Notebooks"
+
+#: apps/notebooks/views_frontend.py:38
+msgid "Editar Notebook"
+msgstr "Edit Notebook"
+
+#: apps/notebooks/views_frontend.py:41
+msgid "Notebook atualizado."
+msgstr ""
+
+#: apps/notebooks/views_frontend.py:46
+#, fuzzy
+#| msgid "Notebook"
+msgid "Notebook removido."
+msgstr "Notebook"
+
+#: apps/projetos/apps.py:7 frontend/templates/base.html:145
+#: frontend/templates/projetos/detail.html:11
+#: frontend/templates/projetos/list.html:3
+#: frontend/templates/projetos/list.html:8
+#: frontend/templates/relatorios/index.html:41
+msgid "Projetos"
+msgstr "Projects"
+
+#: apps/projetos/models.py:7
+#, fuzzy
+#| msgid "Nome do projeto ou cliente"
+msgid "nome do projeto (NTT)"
+msgstr "Project or client name"
+
+#: apps/projetos/models.py:17
+msgid "quantidade pessoas - Previsto"
+msgstr ""
+
+#: apps/projetos/models.py:18
+msgid "quantidade pessoas - Atual"
+msgstr ""
+
+#: apps/projetos/models.py:19
+#, fuzzy
+#| msgid "Contrato pendente"
+msgid "contrato pendente"
+msgstr "Pending contract"
+
+#: apps/projetos/models.py:20 frontend/templates/clientes/detail.html:33
+#: frontend/templates/contratos/detail.html:170
+msgid "OV"
+msgstr "OV"
+
+#: apps/projetos/models.py:23
+#, fuzzy
+#| msgid "Por Projeto"
+msgid "URL do projeto"
+msgstr "By Project"
+
+#: apps/projetos/models.py:27
+#, fuzzy
+#| msgid "Gestores do Projeto"
+msgid "gestor do projeto"
+msgstr "Project Managers"
+
+#: apps/projetos/models.py:34 apps/projetos/models.py:52
+#: apps/projetos/models.py:89
+#, fuzzy
+#| msgid "Projeto"
+msgid "projeto"
+msgstr "Project"
+
+#: apps/projetos/models.py:35
+#, fuzzy
+#| msgid "projeto(s)"
+msgid "projetos"
+msgstr "project(s)"
+
+#: apps/projetos/models.py:54 apps/projetos/models.py:91
+#, fuzzy
+#| msgid "Gestores do Projeto"
+msgid "nome do projeto"
+msgstr "Project Managers"
+
+#: apps/projetos/models.py:60
+#, fuzzy
+#| msgid "Gestores do Projeto"
+msgid "gerente de projeto"
+msgstr "Project Managers"
+
+#: apps/projetos/models.py:66
+msgid "Colaborador específico sob a gestão deste GP neste projeto."
+msgstr ""
+
+#: apps/projetos/models.py:68 apps/projetos/models.py:100
+#, fuzzy
+#| msgid "Novo Colaborador"
+msgid "nome do colaborador"
+msgstr "New Employee"
+
+#: apps/projetos/models.py:72
+#, fuzzy
+#| msgid "Gestores do Projeto"
+msgid "gestor de projeto"
+msgstr "Project Managers"
+
+#: apps/projetos/models.py:73
+#, fuzzy
+#| msgid "Gestores do Projeto"
+msgid "gestores de projeto"
+msgstr "Project Managers"
+
+#: apps/projetos/models.py:92
+#, fuzzy
+#| msgid "Por Projeto"
+msgid "OV do projeto"
+msgstr "By Project"
+
+#: apps/projetos/models.py:102
+#, fuzzy
+#| msgid "Gestores do Projeto"
+msgid "custo no projeto"
+msgstr "Project Managers"
+
+#: apps/projetos/models.py:106
+#, fuzzy
+#| msgid "Squad"
+msgid "squad"
+msgstr "Squad"
+
+#: apps/projetos/models.py:107
+#, fuzzy
+#| msgid "Gestores do Projeto"
+msgid "contato do projeto"
+msgstr "Project Managers"
+
+#: apps/projetos/models.py:112
+msgid "Project Owner 1"
+msgstr ""
+
+#: apps/projetos/models.py:117
+msgid "Project Owner 2"
+msgstr ""
+
+#: apps/projetos/models.py:122
+#, fuzzy
+#| msgid "Gestor"
+msgid "gestor"
+msgstr "Manager"
+
+#: apps/projetos/models.py:128
+#, fuzzy
+#| msgid "Alocar Colaborador"
+msgid "alocação de colaborador"
+msgstr "Allocate Employee"
+
+#: apps/projetos/models.py:129
+#, fuzzy
+#| msgid "Relatório de Colaboradores"
+msgid "alocações de colaboradores"
+msgstr "Employee Report"
+
+#: apps/projetos/models.py:182
+#, fuzzy
+#| msgid "Ocupação"
+msgid "alocação"
+msgstr "Occupancy"
+
+#: apps/projetos/models.py:185
+#, fuzzy
+#| msgid "Horas por dia"
+msgid "horas por dia"
+msgstr "Hours per day"
+
+#: apps/projetos/models.py:186
+msgid "Horas diárias dedicadas a este projeto (máx. 8h total)"
+msgstr ""
+
+#: apps/projetos/models.py:195
+#, fuzzy
+#| msgid "Dedicação parcial"
+msgid "alocação parcial"
+msgstr "Partial dedication"
+
+#: apps/projetos/models.py:196
+#, fuzzy
+#| msgid "Alocações ativas"
+msgid "alocações parciais"
+msgstr "Active allocations"
+
+#: apps/projetos/views_frontend.py:33 frontend/templates/projetos/list.html:13
+msgid "Novo Projeto"
+msgstr "New Project"
+
+#: apps/projetos/views_frontend.py:35
+#, fuzzy
+#| msgid "Projetos vinculados"
+msgid "Projeto criado."
+msgstr "Linked projects"
+
+#: apps/projetos/views_frontend.py:39
+msgid "Editar Projeto"
+msgstr "Edit Project"
+
+#: apps/projetos/views_frontend.py:42
+#, fuzzy
+#| msgid "Projeto Atual"
+msgid "Projeto atualizado."
+msgstr "Current Project"
+
+#: apps/projetos/views_frontend.py:47
+#, fuzzy
+#| msgid "Projetos vinculados"
+msgid "Projeto removido."
+msgstr "Linked projects"
+
+#: apps/projetos/views_frontend.py:51
+#: frontend/templates/projetos/alocacao_form.html:3
+#: frontend/templates/projetos/alocacao_form.html:10
+#, fuzzy
+#| msgid "Localização"
+msgid "Nova Alocação"
+msgstr "Location"
+
+#: apps/projetos/views_frontend.py:51
+#: frontend/templates/projetos/alocacao_form.html:25
+#: frontend/templates/projetos/list.html:12
+msgid "Alocar"
+msgstr "Allocate"
+
+#: apps/projetos/views_frontend.py:53
+#, fuzzy
+#| msgid "Colaboradores Alocados"
+msgid "Colaborador alocado com sucesso."
+msgstr "Allocated Employees"
+
+#: apps/relatorios/apps.py:7
+#, fuzzy
+#| msgid "Relatórios"
+msgid "Relatorios"
+msgstr "Reports"
+
+#: apps/usuarios/views.py:18
+msgid "Acesso restrito a gestores."
+msgstr "Access restricted to managers."
+
+#: apps/usuarios/views.py:53 apps/usuarios/views.py:65
+#: frontend/templates/usuarios/list.html:18
+msgid "Novo Usuário"
+msgstr "New User"
+
+#: apps/usuarios/views.py:78 apps/usuarios/views.py:92
+#, fuzzy
+#| msgid "Excluir Usuário"
+msgid "Editar Usuário"
+msgstr "Delete User"
+
+#: apps/usuarios/views.py:106
+msgid "Você não pode excluir sua própria conta."
+msgstr "You cannot delete your own account."
+
+#: apps/usuarios/views.py:125
+msgid "As senhas não coincidem."
+msgstr "Passwords do not match."
+
+#: apps/usuarios/views.py:128
+msgid "A senha deve ter pelo menos 8 caracteres."
+msgstr "Password must be at least 8 characters."
+
+#: config/settings.py:139
+#, fuzzy
+#| msgid "Português"
+msgid "Português do Brasil"
+msgstr "Portuguese"
+
+#: config/settings.py:140
+msgid "English"
+msgstr "English"
+
+#: config/settings.py:141
+msgid "Español"
+msgstr "Spanish"
+
+#: frontend/templates/base.html:24 frontend/templates/base.html:135
+msgid "Gestão"
+msgstr "Management"
+
+#: frontend/templates/base.html:36
+msgid "Idioma"
+msgstr "Language"
+
+#: frontend/templates/base.html:99
+#: frontend/templates/colaboradores/profile.html:3
+#: frontend/templates/colaboradores/profile.html:7
+msgid "Meu Perfil"
+msgstr "My Profile"
+
+#: frontend/templates/base.html:102
+#: frontend/templates/colaboradores/profile.html:11
+#: frontend/templates/registration/change_password.html:4
+msgid "Alterar Senha"
+msgstr "Change Password"
+
+#: frontend/templates/base.html:106
+msgid "Administração"
+msgstr "Administration"
+
+#: frontend/templates/base.html:109
+msgid "API Docs"
+msgstr "API Docs"
+
+#: frontend/templates/base.html:117 frontend/templates/base.html:229
+msgid "Sair"
+msgstr "Log Out"
+
+#: frontend/templates/base.html:128
+msgid "Principal"
+msgstr "Main"
+
+#: frontend/templates/base.html:141 frontend/templates/usuarios/form.html:11
+#: frontend/templates/usuarios/list.html:13
+#: frontend/templates/usuarios/reset_password.html:10
+msgid "Usuários"
+msgstr "Users"
+
+#: frontend/templates/base.html:154
+#: frontend/templates/centrodecusto/centrocusto_confirm_delete.html:12
+#: frontend/templates/centrodecusto/centrocusto_detail.html:12
+#: frontend/templates/centrodecusto/centrocusto_form.html:12
+#: frontend/templates/centrodecusto/centrocusto_list.html:3
+#: frontend/templates/centrodecusto/centrocusto_list.html:9
+#, fuzzy
+#| msgid "Centro de Custo"
+msgid "Centros de Custo"
+msgstr "Cost Center"
+
+#: frontend/templates/base.html:157
+#: frontend/templates/colaboradores/detail.html:134
+#: frontend/templates/notebooks/detail.html:11
+#: frontend/templates/notebooks/list.html:3
+#: frontend/templates/notebooks/list.html:8
+#: frontend/templates/relatorios/index.html:85
+#: frontend/templates/timeline/index.html:35
+msgid "Notebooks"
+msgstr "Notebooks"
+
+#: frontend/templates/base.html:162 frontend/templates/base.html:164
+msgid "Timeline"
+msgstr "Timeline"
+
+#: frontend/templates/base.html:170
+msgid "Análises"
+msgstr "Analytics"
+
+#: frontend/templates/base.html:172 frontend/templates/relatorios/index.html:3
+#: frontend/templates/relatorios/index.html:8
+msgid "Relatórios"
+msgstr "Reports"
+
+#: frontend/templates/base.html:216
+#, fuzzy
+#| msgid "Usuários do Sistema"
+msgid "Sair do sistema"
+msgstr "System Users"
+
+#: frontend/templates/base.html:219
+#, fuzzy
+#| msgid "Tem certeza que deseja excluir o usuário"
+msgid "Tem certeza que deseja sair do sistema?"
+msgstr "Are you sure you want to delete user"
+
+#: frontend/templates/base.html:223
+#: frontend/templates/centrodecusto/centrocusto_confirm_delete.html:52
+#: frontend/templates/centrodecusto/centrocusto_form.html:48
+#: frontend/templates/clientes/confirm_delete.html:13
+#: frontend/templates/clientes/form.html:24
+#: frontend/templates/colaboradores/confirm_delete.html:14
+#: frontend/templates/colaboradores/form.html:27
+#: frontend/templates/contratos/confirm_delete.html:13
+#: frontend/templates/contratos/form.html:204
+#: frontend/templates/contratos/form.html:227
+#: frontend/templates/contratos/form.html:297
+#: frontend/templates/notebooks/confirm_delete.html:13
+#: frontend/templates/notebooks/form.html:24
+#: frontend/templates/projetos/alocacao_form.html:24
+#: frontend/templates/projetos/confirm_delete.html:13
+#: frontend/templates/projetos/form.html:24
+#: frontend/templates/registration/change_password.html:35
+#: frontend/templates/usuarios/confirm_delete.html:39
+#: frontend/templates/usuarios/form.html:137
+#: frontend/templates/usuarios/reset_password.html:54
+msgid "Cancelar"
+msgstr "Cancel"
+
+#: frontend/templates/centrodecusto/centrocusto_confirm_delete.html:3
+#: frontend/templates/centrodecusto/centrocusto_confirm_delete.html:15
+#: frontend/templates/centrodecusto/centrocusto_list.html:89
+#: frontend/templates/clientes/confirm_delete.html:14
+#: frontend/templates/colaboradores/confirm_delete.html:15
+#: frontend/templates/contratos/confirm_delete.html:14
+#: frontend/templates/notebooks/confirm_delete.html:14
+#: frontend/templates/projetos/confirm_delete.html:14
+#: frontend/templates/usuarios/list.html:134
+msgid "Excluir"
+msgstr "Delete"
+
+#: frontend/templates/centrodecusto/centrocusto_confirm_delete.html:9
+#, fuzzy
+#| msgid "Centro de Custo"
+msgid "Excluir Centro de Custo"
+msgstr "Cost Center"
+
+#: frontend/templates/centrodecusto/centrocusto_confirm_delete.html:35
+msgid ""
+"Tem certeza que deseja excluir este centro de custo? Esta ação não pode ser "
+"desfeita."
+msgstr ""
+
+#: frontend/templates/centrodecusto/centrocusto_confirm_delete.html:43
+#, python-format
+msgid ""
+"\n"
+"        Este centro de custo possui %(n)s alocação(ões) ativa(s). As "
+"alocações não serão excluídas, mas perderão a referência ao código.\n"
+"      "
+msgstr ""
+
+#: frontend/templates/centrodecusto/centrocusto_confirm_delete.html:57
+#: frontend/templates/clientes/confirm_delete.html:3
+#: frontend/templates/contratos/confirm_delete.html:3
+#: frontend/templates/notebooks/confirm_delete.html:3
+#: frontend/templates/projetos/confirm_delete.html:3
+msgid "Confirmar Exclusão"
+msgstr "Confirm Deletion"
+
+#: frontend/templates/centrodecusto/centrocusto_detail.html:21
+#: frontend/templates/centrodecusto/centrocusto_list.html:83
+#: frontend/templates/clientes/detail.html:13
+#: frontend/templates/colaboradores/detail.html:18
+#: frontend/templates/colaboradores/list.html:94
+#: frontend/templates/contratos/detail.html:19
+#: frontend/templates/contratos/form.html:160
+#: frontend/templates/notebooks/detail.html:19
+#: frontend/templates/projetos/detail.html:19
+#: frontend/templates/usuarios/list.html:127
+msgid "Editar"
+msgstr "Edit"
+
+#: frontend/templates/centrodecusto/centrocusto_detail.html:25
+#: frontend/templates/clientes/detail.html:15
+#: frontend/templates/colaboradores/detail.html:22
+#: frontend/templates/contratos/detail.html:23
+#: frontend/templates/notebooks/detail.html:23
+#: frontend/templates/projetos/detail.html:23
+#: frontend/templates/registration/register.html:92
+#: frontend/templates/usuarios/confirm_delete.html:12
+#: frontend/templates/usuarios/form.html:18
+#: frontend/templates/usuarios/reset_password.html:17
+msgid "Voltar"
+msgstr "Back"
+
+#: frontend/templates/centrodecusto/centrocusto_detail.html:54
+#: frontend/templates/centrodecusto/centrocusto_detail.html:90
+#: frontend/templates/centrodecusto/centrocusto_list.html:50
+#: frontend/templates/colaboradores/detail.html:106
+#: frontend/templates/contratos/detail.html:48
+#: frontend/templates/contratos/list.html:37
+#: frontend/templates/dashboard/centro_custo.html:29
+#: frontend/templates/dashboard/index.html:219
+#: frontend/templates/dashboard/index.html:257
+#: frontend/templates/projetos/list.html:30
+#: frontend/templates/timeline/index.html:40
+msgid "Cliente"
+msgstr "Client"
+
+#: frontend/templates/centrodecusto/centrocusto_detail.html:62
+#: frontend/templates/timeline/colaborador.html:488
+msgid "Alocações ativas"
+msgstr "Active allocations"
+
+#: frontend/templates/centrodecusto/centrocusto_detail.html:66
+msgid "Histórico"
+msgstr ""
+
+#: frontend/templates/centrodecusto/centrocusto_detail.html:80
+#: frontend/templates/projetos/detail.html:142
+msgid "Colaboradores Alocados"
+msgstr "Allocated Employees"
+
+#: frontend/templates/centrodecusto/centrocusto_detail.html:88
+#: frontend/templates/centrodecusto/centrocusto_detail.html:153
+#: frontend/templates/colaboradores/list.html:50
+#: frontend/templates/dashboard/centro_custo.html:27
+#: frontend/templates/dashboard/gestor_equipe.html:53
+#: frontend/templates/dashboard/index.html:290
+#: frontend/templates/projetos/detail.html:150
+#: frontend/templates/projetos/detail.html:223
+#: frontend/templates/timeline/index.html:39
+msgid "Colaborador"
+msgstr "Employee"
+
+#: frontend/templates/centrodecusto/centrocusto_detail.html:89
+#: frontend/templates/centrodecusto/centrocusto_detail.html:154
+#: frontend/templates/clientes/detail.html:33
+#: frontend/templates/colaboradores/detail.html:106
+#: frontend/templates/contratos/detail.html:169
+#: frontend/templates/dashboard/centro_custo.html:28
+#: frontend/templates/dashboard/index.html:257
+#: frontend/templates/projetos/list.html:30
+msgid "Projeto"
+msgstr "Project"
+
+#: frontend/templates/centrodecusto/centrocusto_detail.html:92
+#: frontend/templates/centrodecusto/centrocusto_detail.html:155
+#: frontend/templates/clientes/detail.html:59
+#: frontend/templates/colaboradores/detail.html:106
+#: frontend/templates/contratos/detail.html:52
+#: frontend/templates/contratos/list.html:37
+#: frontend/templates/dashboard/centro_custo.html:31
+#: frontend/templates/projetos/detail.html:77
+#: frontend/templates/projetos/detail.html:154
+msgid "Início"
+msgstr "Start"
+
+#: frontend/templates/centrodecusto/centrocusto_detail.html:119
+#: frontend/templates/projetos/detail.html:197
+#, fuzzy
+#| msgid "Por Colaborador"
+msgid "Ver colaborador"
+msgstr "By Employee"
+
+#: frontend/templates/centrodecusto/centrocusto_detail.html:129
+#, fuzzy
+#| msgid "Nenhum colaborador alocado neste projeto."
+msgid "Nenhum colaborador ativo neste centro de custo."
+msgstr "No employees allocated to this project."
+
+#: frontend/templates/centrodecusto/centrocusto_detail.html:145
+#, fuzzy
+#| msgid "Histórico de Alocações"
+msgid "Histórico de Alocações Encerradas"
+msgstr "Allocation History"
+
+#: frontend/templates/centrodecusto/centrocusto_detail.html:156
+#: frontend/templates/clientes/detail.html:59
+#: frontend/templates/contratos/detail.html:56
+#: frontend/templates/contratos/list.html:37
+#: frontend/templates/projetos/detail.html:84
+msgid "Término"
+msgstr "End"
+
+#: frontend/templates/centrodecusto/centrocusto_list.html:12
+#, fuzzy
+#| msgid "Centro de Custo"
+msgid "Gestão de centros de custo"
+msgstr "Cost Center"
+
+#: frontend/templates/centrodecusto/centrocusto_list.html:28
+#: frontend/templates/centrodecusto/centrocusto_list.html:33
+#: frontend/templates/timeline/colaborador.html:198
+msgid "Buscar"
+msgstr "Search"
+
+#: frontend/templates/centrodecusto/centrocusto_list.html:30
+msgid "Código ou descrição..."
+msgstr ""
+
+#: frontend/templates/centrodecusto/centrocusto_list.html:37
+#: frontend/templates/clientes/list.html:23
+#: frontend/templates/colaboradores/list.html:40
+#: frontend/templates/contratos/list.html:31
+#: frontend/templates/notebooks/list.html:23
+#: frontend/templates/projetos/list.html:24
+#: frontend/templates/timeline/colaborador.html:202
+#: frontend/templates/usuarios/list.html:63
+msgid "Limpar"
+msgstr "Clear"
+
+#: frontend/templates/centrodecusto/centrocusto_list.html:48
+#: frontend/templates/clientes/detail.html:59
+#: frontend/templates/contratos/list.html:37
+msgid "Código"
+msgstr ""
+
+#: frontend/templates/centrodecusto/centrocusto_list.html:49
+#: frontend/templates/contratos/detail.html:94
+#: frontend/templates/contratos/form.html:261
+#: frontend/templates/projetos/detail.html:129
+msgid "Descrição"
+msgstr "Description"
+
+#: frontend/templates/centrodecusto/centrocusto_list.html:51
+#: frontend/templates/dashboard/index.html:96
+#: frontend/templates/relatorios/index.html:63
+msgid "Alocações Ativas"
+msgstr "Active Allocations"
+
+#: frontend/templates/centrodecusto/centrocusto_list.html:52
+#: frontend/templates/clientes/detail.html:59
+#: frontend/templates/colaboradores/list.html:53
+#: frontend/templates/contratos/detail.html:172
+#: frontend/templates/contratos/list.html:23
+#: frontend/templates/contratos/list.html:37
+#: frontend/templates/notebooks/list.html:29
+#: frontend/templates/usuarios/form.html:55
+#: frontend/templates/usuarios/list.html:51
+#: frontend/templates/usuarios/list.html:82
+msgid "Status"
+msgstr "Status"
+
+#: frontend/templates/centrodecusto/centrocusto_list.html:53
+#: frontend/templates/clientes/detail.html:33
+#: frontend/templates/clientes/list.html:29
+#: frontend/templates/colaboradores/list.html:56
+#: frontend/templates/contratos/detail.html:173
+#: frontend/templates/contratos/list.html:37
+#: frontend/templates/notebooks/list.html:29
+#: frontend/templates/partials/list_table.html:10
+#: frontend/templates/projetos/detail.html:156
+#: frontend/templates/projetos/list.html:30
+#: frontend/templates/usuarios/list.html:86
+msgid "Ações"
+msgstr "Actions"
+
+#: frontend/templates/centrodecusto/centrocusto_list.html:78
+msgid "Detalhes"
+msgstr "Details"
+
+#: frontend/templates/centrodecusto/centrocusto_list.html:101
+#, fuzzy
+#| msgid "Nenhum usuário encontrado"
+msgid "Nenhum centro de custo encontrado."
+msgstr "No users found"
+
+#: frontend/templates/centrodecusto/centrocusto_list.html:104
+#, fuzzy
+#| msgid "Cadastrar Colaborador"
+msgid "Cadastrar agora"
+msgstr "Register Employee"
+
+#: frontend/templates/centrodecusto/centrocusto_list.html:118
+msgid "Página"
+msgstr ""
+
+#: frontend/templates/centrodecusto/centrocusto_list.html:118
+msgid "de"
+msgstr ""
+
+#: frontend/templates/clientes/confirm_delete.html:10
+#: frontend/templates/colaboradores/confirm_delete.html:9
+#: frontend/templates/contratos/confirm_delete.html:10
+#: frontend/templates/contratos/form.html:233
+#: frontend/templates/notebooks/confirm_delete.html:10
+#: frontend/templates/projetos/confirm_delete.html:10
+#: frontend/templates/usuarios/confirm_delete.html:22
+msgid "Confirmar exclusão"
+msgstr "Confirm deletion"
+
+#: frontend/templates/clientes/confirm_delete.html:11
+#: frontend/templates/contratos/confirm_delete.html:11
+#: frontend/templates/notebooks/confirm_delete.html:11
+#: frontend/templates/projetos/confirm_delete.html:11
+#: frontend/templates/usuarios/confirm_delete.html:26
+msgid "Esta ação não pode ser desfeita."
+msgstr "This action cannot be undone."
+
+#: frontend/templates/clientes/detail.html:19
+msgid "Dados do Cliente"
+msgstr "Client Data"
+
+#: frontend/templates/clientes/detail.html:23
+#: frontend/templates/clientes/list.html:29
+msgid "Nome"
+msgstr "Name"
+
+#: frontend/templates/clientes/detail.html:24
+#, fuzzy
+#| msgid "Responsável"
+msgid "Responsável NTT Data"
+msgstr "Responsible"
+
+#: frontend/templates/clientes/detail.html:30
+#: frontend/templates/colaboradores/detail.html:103
+#: frontend/templates/dashboard/gestor_equipe.html:56
+#: frontend/templates/dashboard/index.html:68
+msgid "Projetos Ativos"
+msgstr "Active Projects"
+
+#: frontend/templates/clientes/detail.html:33
+#: frontend/templates/dashboard/index.html:257
+#: frontend/templates/projetos/list.html:30
+#, fuzzy
+#| msgid "Alocado"
+msgid "Alocação"
+msgstr "Allocated"
+
+#: frontend/templates/clientes/detail.html:59
+msgid "FTE"
+msgstr "FTE"
+
+#: frontend/templates/clientes/detail.html:67
+#: frontend/templates/contratos/detail.html:38
+#: frontend/templates/contratos/detail.html:112
+#: frontend/templates/contratos/list.html:46
+msgid "Vigente"
+msgstr "Active"
+
+#: frontend/templates/clientes/detail.html:67
+#: frontend/templates/contratos/detail.html:40
+#: frontend/templates/contratos/detail.html:112
+#: frontend/templates/contratos/detail.html:189
+#: frontend/templates/contratos/list.html:46
+#: frontend/templates/notebooks/detail.html:125
+#: frontend/templates/projetos/detail.html:41
+#: frontend/templates/timeline/colaborador.html:422
+#: frontend/templates/timeline/colaborador.html:479
+#: frontend/templates/timeline/colaborador.html:532
+msgid "Encerrado"
+msgstr "Closed"
+
+#: frontend/templates/clientes/list.html:19
+#: frontend/templates/colaboradores/list.html:23
+#: frontend/templates/contratos/list.html:19
+#: frontend/templates/notebooks/list.html:19
+#: frontend/templates/projetos/list.html:20
+#: frontend/templates/usuarios/list.html:38
+msgid "Busca"
+msgstr "Search"
+
+#: frontend/templates/clientes/list.html:22
+#: frontend/templates/colaboradores/list.html:37
+#: frontend/templates/contratos/list.html:30
+#: frontend/templates/notebooks/list.html:22
+#: frontend/templates/projetos/list.html:23
+#: frontend/templates/usuarios/list.html:60
+msgid "Filtrar"
+msgstr "Filter"
+
+#: frontend/templates/clientes/list.html:29
+#, fuzzy
+#| msgid "Responsável"
+msgid "Responsável NTT"
+msgstr "Responsible"
+
+#: frontend/templates/clientes/list.html:45
+#, fuzzy
+#| msgid "Nenhum usuário encontrado"
+msgid "Nenhum cliente encontrado."
+msgstr "No users found"
+
+#: frontend/templates/colaboradores/confirm_delete.html:3
+#, fuzzy
+#| msgid "Por Colaborador"
+msgid "Excluir Colaborador"
+msgstr "By Employee"
+
+#: frontend/templates/colaboradores/confirm_delete.html:11
+#, python-format
+msgid ""
+"Tem certeza que deseja excluir o colaborador <strong>%(nome)s</strong>? Esta "
+"ação não pode ser desfeita."
+msgstr ""
+
+#: frontend/templates/colaboradores/detail.html:78
+#: frontend/templates/usuarios/form.html:84
+msgid "Dados Profissionais"
+msgstr "Professional Data"
+
+#: frontend/templates/colaboradores/detail.html:83
+msgid "Local"
+msgstr "Location"
+
+#: frontend/templates/colaboradores/detail.html:86
+#: frontend/templates/colaboradores/list.html:55
+#: frontend/templates/dashboard/index.html:290
+#: frontend/templates/usuarios/list.html:84
+msgid "Admissão"
+msgstr "Hire Date"
+
+#: frontend/templates/colaboradores/detail.html:87
+msgid "Demissão"
+msgstr "Termination"
+
+#: frontend/templates/colaboradores/detail.html:93
+#: frontend/templates/dashboard/centro_custo.html:3
+#: frontend/templates/dashboard/centro_custo.html:11
+msgid "Centro de Custo"
+msgstr "Cost Center"
+
+#: frontend/templates/colaboradores/detail.html:106
+#: frontend/templates/projetos/detail.html:152
+msgid "Squad"
+msgstr "Squad"
+
+#: frontend/templates/colaboradores/detail.html:106
+#: frontend/templates/projetos/detail.html:153
+msgid "Product Owner"
+msgstr ""
+
+#: frontend/templates/colaboradores/list.html:25
+msgid "Nome, e-mail, matrícula..."
+msgstr "Name, email, employee ID..."
+
+#: frontend/templates/colaboradores/list.html:28
+#: frontend/templates/colaboradores/list.html:52
+#: frontend/templates/usuarios/confirm_delete.html:30
+#: frontend/templates/usuarios/form.html:50
+#: frontend/templates/usuarios/list.html:42
+#: frontend/templates/usuarios/list.html:81
+msgid "Perfil"
+msgstr "Profile"
+
+#: frontend/templates/colaboradores/list.html:30
+#: frontend/templates/contratos/list.html:25
+#: frontend/templates/usuarios/list.html:44
+#: frontend/templates/usuarios/list.html:53
+msgid "Todos"
+msgstr "All"
+
+#: frontend/templates/colaboradores/list.html:51
+#, fuzzy
+#| msgid "Função"
+msgid "Cargo / Função"
+msgstr "Role"
+
+#: frontend/templates/colaboradores/list.html:54
+msgid "Localidade"
+msgstr "Location"
+
+#: frontend/templates/colaboradores/list.html:90
+msgid "Visualizar"
+msgstr "View"
+
+#: frontend/templates/colaboradores/list.html:106
+msgid "Nenhum colaborador encontrado"
+msgstr "No employees found"
+
+#: frontend/templates/colaboradores/list.html:107
+#: frontend/templates/usuarios/list.html:147
+msgid "Tente ajustar os filtros de busca."
+msgstr "Try adjusting the search filters."
+
+#: frontend/templates/colaboradores/profile.html:25
+msgid "Desde:"
+msgstr "Since:"
+
+#: frontend/templates/colaboradores/profile.html:26
+msgid "Último acesso:"
+msgstr ""
+
+#: frontend/templates/colaboradores/profile.html:30
+msgid "Editar Informações"
+msgstr "Edit Information"
+
+#: frontend/templates/colaboradores/profile.html:45
+msgid "Salvar alterações"
+msgstr ""
+
+#: frontend/templates/contratos/detail.html:43
+msgid "Renovável"
+msgstr "Renewable"
+
+#: frontend/templates/contratos/detail.html:65
+msgid "Resp. cliente"
+msgstr "Client contact"
+
+#: frontend/templates/contratos/detail.html:71
+#, fuzzy
+#| msgid "Contratos Vigentes"
+msgid "Contato Pré-Vendas"
+msgstr "Active Contracts"
+
+#: frontend/templates/contratos/detail.html:77
+#, fuzzy
+#| msgid "Gerente"
+msgid "Gerente de Conta"
+msgstr "Supervisor"
+
+#: frontend/templates/contratos/detail.html:100
+msgid "Vigência"
+msgstr "Validity"
+
+#: frontend/templates/contratos/detail.html:104
+#: frontend/templates/timeline/index.html:41
+msgid "Período"
+msgstr "Period"
+
+#: frontend/templates/contratos/detail.html:128
+#: frontend/templates/contratos/form.html:117
+msgid "Anexos PCT"
+msgstr ""
+
+#: frontend/templates/contratos/detail.html:147
+msgid "Baixar"
+msgstr ""
+
+#: frontend/templates/contratos/detail.html:152
+#: frontend/templates/contratos/form.html:173
+msgid "Nenhum anexo PCT cadastrado."
+msgstr ""
+
+#: frontend/templates/contratos/detail.html:162
+msgid "Projetos vinculados"
+msgstr "Linked projects"
+
+#: frontend/templates/contratos/detail.html:171
+#: frontend/templates/projetos/detail.html:69
+msgid "Ocupação"
+msgstr "Occupancy"
+
+#: frontend/templates/contratos/detail.html:208
+msgid "Nenhum projeto vinculado a este contrato."
+msgstr "No projects linked to this contract."
+
+#: frontend/templates/contratos/form.html:131
+msgid "Salve o contrato primeiro para adicionar Anexos PCT."
+msgstr ""
+
+#: frontend/templates/contratos/form.html:167
+msgid "Deletar"
+msgstr ""
+
+#: frontend/templates/contratos/form.html:182
+msgid "Selecionar Todos"
+msgstr ""
+
+#: frontend/templates/contratos/form.html:189
+msgid "Deletar Selecionados"
+msgstr ""
+
+#: frontend/templates/contratos/form.html:194
+#: frontend/templates/contratos/form.html:249
+#, fuzzy
+#| msgid "Adicionar"
+msgid "Adicionar PCT"
+msgstr "Add"
+
+#: frontend/templates/contratos/form.html:276
+msgid "Remover arquivo"
+msgstr ""
+
+#: frontend/templates/contratos/form.html:283
+msgid "Arquivo"
+msgstr ""
+
+#: frontend/templates/contratos/form.html:331
+msgid "Fechar"
+msgstr ""
+
+#: frontend/templates/contratos/form.html:335
+msgid "Download"
+msgstr ""
+
+#: frontend/templates/contratos/list.html:26
+#, fuzzy
+#| msgid "Vigente"
+msgid "Vigentes"
+msgstr "Active"
+
+#: frontend/templates/contratos/list.html:27
+#, fuzzy
+#| msgid "Encerrado"
+msgid "Encerrados"
+msgstr "Closed"
+
+#: frontend/templates/contratos/list.html:56
+#, fuzzy
+#| msgid "Nenhum colaborador encontrado"
+msgid "Nenhum contrato encontrado."
+msgstr "No employees found"
+
+#: frontend/templates/dashboard/centro_custo.html:21
+#: frontend/templates/timeline/colaborador.html:506
+msgid "pessoa(s)"
+msgstr "person(s)"
+
+#: frontend/templates/dashboard/centro_custo.html:58
+#, fuzzy
+#| msgid "Nenhum resultado para"
+msgid "Nenhum resultado."
+msgstr "No results for"
+
+#: frontend/templates/dashboard/gestor_equipe.html:16
+msgid "Equipe do Gestor"
+msgstr ""
+
+#: frontend/templates/dashboard/gestor_equipe.html:23
+#, fuzzy
+#| msgid "Meu Perfil"
+msgid "Ver perfil"
+msgstr "My Profile"
+
+#: frontend/templates/dashboard/gestor_equipe.html:34
+#, fuzzy
+#| msgid "Colaboradores no Projeto"
+msgid "Colaboradores na Equipe"
+msgstr "Project Employees"
+
+#: frontend/templates/dashboard/gestor_equipe.html:46
+msgid "Membros da Equipe"
+msgstr ""
+
+#: frontend/templates/dashboard/gestor_equipe.html:86
+#, fuzzy
+#| msgid "Alocações ativas"
+msgid "Sem alocação ativa"
+msgstr "Active allocations"
+
+#: frontend/templates/dashboard/gestor_equipe.html:100
+#, fuzzy
+#| msgid "Nenhum colaborador alocado neste projeto."
+msgid "Nenhum colaborador nesta equipe."
+msgstr "No employees allocated to this project."
+
+#: frontend/templates/dashboard/index.html:27
+#, fuzzy
+#| msgid "Contratos Vencendo em 60 Dias"
+msgid "contrato(s) vencem em 30 dias"
+msgstr "Contracts Expiring in 60 Days"
+
+#: frontend/templates/dashboard/index.html:28
+#: frontend/templates/dashboard/index.html:35
+#: frontend/templates/dashboard/index.html:42
+msgid "Ver"
+msgstr ""
+
+#: frontend/templates/dashboard/index.html:34
+#, fuzzy
+#| msgid "Contrato pendente"
+msgid "projeto(s) com contrato pendente"
+msgstr "Pending contract"
+
+#: frontend/templates/dashboard/index.html:41
+#, fuzzy
+#| msgid "Colaboradores Alocados"
+msgid "colaborador(es) sem alocação"
+msgstr "Allocated Employees"
+
+#: frontend/templates/dashboard/index.html:54
+msgid "Colaboradores Ativos"
+msgstr "Active Employees"
+
+#: frontend/templates/dashboard/index.html:60
+#, fuzzy
+#| msgid "Colaboradores no Projeto"
+msgid "alocados em projetos"
+msgstr "Project Employees"
+
+#: frontend/templates/dashboard/index.html:74
+msgid "clientes atendidos"
+msgstr ""
+
+#: frontend/templates/dashboard/index.html:82
+msgid "Contratos Vigentes"
+msgstr "Active Contracts"
+
+#: frontend/templates/dashboard/index.html:88
+msgid "vencem em 30 dias"
+msgstr ""
+
+#: frontend/templates/dashboard/index.html:88
+msgid "Nenhum vencendo em breve"
+msgstr ""
+
+#: frontend/templates/dashboard/index.html:102
+#, fuzzy
+#| msgid "Dedicação"
+msgid "sem alocação"
+msgstr "Dedication"
+
+#: frontend/templates/dashboard/index.html:113
+#, fuzzy
+#| msgid "Dados do Cliente"
+msgid "Headcount por Cliente"
+msgstr "Client Data"
+
+#: frontend/templates/dashboard/index.html:124
+msgid "Alocações por Projeto"
+msgstr "Allocations by Project"
+
+#: frontend/templates/dashboard/index.html:140
+#, fuzzy
+#| msgid "Gestores do Projeto"
+msgid "Saúde dos Projetos"
+msgstr "Project Managers"
+
+#: frontend/templates/dashboard/index.html:142
+#: frontend/templates/dashboard/index.html:212
+#: frontend/templates/dashboard/index.html:253
+#: frontend/templates/dashboard/index.html:286
+msgid "Ver todos"
+msgstr ""
+
+#: frontend/templates/dashboard/index.html:148
+#, fuzzy
+#| msgid "Alocado"
+msgid "Sub-alocados"
+msgstr "Allocated"
+
+#: frontend/templates/dashboard/index.html:166
+msgid "Atenção"
+msgstr "Warning"
+
+#: frontend/templates/dashboard/index.html:184
+msgid "Saudáveis"
+msgstr ""
+
+#: frontend/templates/dashboard/index.html:201
+#, fuzzy
+#| msgid "Nenhum resultado para"
+msgid "Nenhum projeto ativo."
+msgstr "No results for"
+
+#: frontend/templates/dashboard/index.html:210
+msgid "Contratos Vencendo em 60 Dias"
+msgstr "Contracts Expiring in 60 Days"
+
+#: frontend/templates/dashboard/index.html:218
+#: frontend/templates/projetos/detail.html:112
+#: frontend/templates/projetos/list.html:30
+msgid "Contrato"
+msgstr "Contract"
+
+#: frontend/templates/dashboard/index.html:220
+msgid "Vencimento"
+msgstr ""
+
+#: frontend/templates/dashboard/index.html:221
+msgid "Prazo"
+msgstr ""
+
+#: frontend/templates/dashboard/index.html:239
+#, fuzzy
+#| msgid "Contratos Vencendo em 60 Dias"
+msgid "Nenhum contrato vencendo em 60 dias."
+msgstr "Contracts Expiring in 60 Days"
+
+#: frontend/templates/dashboard/index.html:252
+#, fuzzy
+#| msgid "Projetos Ativos"
+msgid "Projetos Recentes"
+msgstr "Active Projects"
+
+#: frontend/templates/dashboard/index.html:276
+#, fuzzy
+#| msgid "Nenhum resultado para"
+msgid "Nenhum projeto."
+msgstr "No results for"
+
+#: frontend/templates/dashboard/index.html:285
+msgid "Admissões do Mês"
+msgstr "Monthly Hires"
+
+#: frontend/templates/dashboard/index.html:307
+msgid "Nenhuma admissão este mês."
+msgstr ""
+
+#: frontend/templates/dashboard/index.html:322
+msgid "Pessoas por Gestor"
+msgstr ""
+
+#: frontend/templates/dashboard/index.html:345
+#: frontend/templates/dashboard/index.html:383
+#: frontend/templates/projetos/detail.html:59
+#: frontend/templates/projetos/detail.html:64
+#, fuzzy
+#| msgid "pessoa(s)"
+msgid "pessoas"
+msgstr "person(s)"
+
+#: frontend/templates/dashboard/index.html:352
+msgid "Nenhum gestor com equipe."
+msgstr ""
+
+#: frontend/templates/dashboard/index.html:362
+#, fuzzy
+#| msgid "Centro de Custo"
+msgid "Centro de Custo por Projeto"
+msgstr "Cost Center"
+
+#: frontend/templates/dashboard/index.html:390
+#, fuzzy
+#| msgid "Centro de Custo"
+msgid "Nenhum centro de custo."
+msgstr "Cost Center"
+
+#: frontend/templates/dashboard/index.html:439
+#, fuzzy
+#| msgid "Alocado"
+msgid "Alocados"
+msgstr "Allocated"
+
+#: frontend/templates/notebooks/detail.html:47
+msgid "Patrimônio NTT"
+msgstr "NTT Asset"
+
+#: frontend/templates/notebooks/detail.html:53
+msgid "Patrimônio Cliente"
+msgstr "Client Asset"
+
+#: frontend/templates/notebooks/detail.html:59
+#: frontend/templates/notebooks/list.html:29
+msgid "Localização"
+msgstr "Location"
+
+#: frontend/templates/notebooks/detail.html:65
+#: frontend/templates/notebooks/list.html:29
+msgid "Responsável"
+msgstr "Responsible"
+
+#: frontend/templates/notebooks/detail.html:70
+#: frontend/templates/notebooks/list.html:29
+msgid "Origem"
+msgstr "Origin"
+
+#: frontend/templates/notebooks/detail.html:79
+msgid "Especificações"
+msgstr "Specifications"
+
+#: frontend/templates/notebooks/detail.html:82
+msgid "Marca"
+msgstr "Brand"
+
+#: frontend/templates/notebooks/detail.html:83
+msgid "Modelo"
+msgstr "Model"
+
+#: frontend/templates/notebooks/detail.html:84
+msgid "Nº de Série"
+msgstr "Serial No."
+
+#: frontend/templates/notebooks/detail.html:97
+msgid "Histórico de Responsáveis"
+msgstr "Custodian History"
+
+#: frontend/templates/notebooks/detail.html:117
+#: frontend/templates/notebooks/list.html:43
+msgid "Sem responsável"
+msgstr "No responsible"
+
+#: frontend/templates/notebooks/detail.html:123
+#: frontend/templates/projetos/detail.html:63
+#: frontend/templates/timeline/colaborador.html:420
+msgid "Atual"
+msgstr "Current"
+
+#: frontend/templates/notebooks/detail.html:131
+#: frontend/templates/timeline/colaborador.html:430
+#: frontend/templates/timeline/colaborador.html:539
+msgid "presente"
+msgstr "present"
+
+#: frontend/templates/notebooks/detail.html:151
+msgid "Nenhum histórico registrado para este notebook."
+msgstr "No history recorded for this notebook."
+
+#: frontend/templates/notebooks/list.html:29
+#, fuzzy
+#| msgid "Nº de Série"
+msgid "Nº Série"
+msgstr "Serial No."
+
+#: frontend/templates/notebooks/list.html:29
+#, fuzzy
+#| msgid "Modelo"
+msgid "Marca / Modelo"
+msgstr "Model"
+
+#: frontend/templates/notebooks/list.html:55
+#, fuzzy
+#| msgid "Nenhum colaborador encontrado"
+msgid "Nenhum notebook encontrado."
+msgstr "No employees found"
+
+#: frontend/templates/projetos/alocacao_form.html:7
+msgid "Alocar Colaborador"
+msgstr "Allocate Employee"
+
+#: frontend/templates/projetos/detail.html:44
+msgid "Contrato pendente"
+msgstr "Pending contract"
+
+#: frontend/templates/projetos/detail.html:58
+msgid "Previsto"
+msgstr "Planned"
+
+#: frontend/templates/projetos/detail.html:91
+msgid "URL"
+msgstr ""
+
+#: frontend/templates/projetos/detail.html:155
+msgid "Dedicação"
+msgstr "Dedication"
+
+#: frontend/templates/projetos/detail.html:191
+msgid "Integral"
+msgstr ""
+
+#: frontend/templates/projetos/detail.html:215
+msgid "Gestores do Projeto"
+msgstr "Project Managers"
+
+#: frontend/templates/projetos/detail.html:224
+#, fuzzy
+#| msgid "Projeto"
+msgid "Projeto (nome)"
+msgstr "Project"
+
+#: frontend/templates/projetos/detail.html:253
+msgid "Nenhum colaborador alocado neste projeto."
+msgstr "No employees allocated to this project."
+
+#: frontend/templates/projetos/list.html:57
+#, fuzzy
+#| msgid "Nenhum usuário encontrado"
+msgid "Nenhum projeto encontrado."
+msgstr "No users found"
+
+#: frontend/templates/registration/change_password.html:11
+msgid "Alterar senha"
+msgstr "Change password"
+
+#: frontend/templates/registration/login.html:5
+#: frontend/templates/usuarios/confirm_delete.html:28
+#: frontend/templates/usuarios/list.html:80
+msgid "Login"
+msgstr "Login"
+
+#: frontend/templates/registration/login.html:186
+msgid "Plataforma Next-Gen"
+msgstr ""
+
+#: frontend/templates/registration/login.html:189
+msgid "Gestão Inteligente"
+msgstr ""
+
+#: frontend/templates/registration/login.html:190
+#, fuzzy
+#| msgid "Colaboradores"
+msgid "de Colaboradores"
+msgstr "Employees"
+
+#: frontend/templates/registration/login.html:193
+msgid ""
+"Plataforma centralizada para gestão de equipes, projetos e ativos com "
+"tecnologia de ponta e inteligência artificial."
+msgstr ""
+
+#: frontend/templates/registration/login.html:196
+msgid "Análise em tempo real"
+msgstr ""
+
+#: frontend/templates/registration/login.html:197
+msgid "Segurança empresarial"
+msgstr ""
+
+#: frontend/templates/registration/login.html:198
+msgid "Sincronização em nuvem"
+msgstr ""
+
+#: frontend/templates/registration/login.html:199
+msgid "IA integrada"
+msgstr ""
+
+#: frontend/templates/registration/login.html:202
+#, fuzzy
+#| msgid "Clientes"
+msgid "Clientes Ativos"
+msgstr "Clients"
+
+#: frontend/templates/registration/login.html:203
+#, fuzzy
+#| msgid "Localização"
+msgid "Satisfação"
+msgstr "Location"
+
+#: frontend/templates/registration/login.html:204
+#, fuzzy
+#| msgid "Suporte pontual"
+msgid "Suporte"
+msgstr "Occasional support"
+
+#: frontend/templates/registration/login.html:235
+#, fuzzy
+#| msgid "Acessar sua conta"
+msgid "Acessar plataforma"
+msgstr "Access your account"
+
+#: frontend/templates/registration/login.html:236
+#, fuzzy
+#| msgid "Informe suas credenciais para acessar o sistema."
+msgid "Digite suas credenciais para continuar"
+msgstr "Enter your credentials to access the system."
+
+#: frontend/templates/registration/login.html:293
+msgid "Esqueci minha senha"
+msgstr "Forgot my password"
+
+#: frontend/templates/registration/login.html:298
+msgid "Entrar"
+msgstr "Sign In"
+
+#: frontend/templates/registration/password_reset.html:6
+#: frontend/templates/registration/password_reset_complete.html:6
+#: frontend/templates/registration/password_reset_confirm.html:6
+#: frontend/templates/registration/password_reset_done.html:6
+#: frontend/templates/usuarios/list.html:130
+msgid "Redefinir senha"
+msgstr "Reset password"
+
+#: frontend/templates/registration/password_reset.html:9
+#: frontend/templates/registration/password_reset_complete.html:9
+#: frontend/templates/registration/password_reset_confirm.html:9
+#: frontend/templates/registration/password_reset_done.html:9
+msgid "Enviar"
+msgstr ""
+
+#: frontend/templates/registration/password_reset.html:13
+#: frontend/templates/registration/password_reset_complete.html:13
+#: frontend/templates/registration/password_reset_confirm.html:13
+#: frontend/templates/registration/password_reset_done.html:13
+#, fuzzy
+#| msgid "Voltar à Timeline"
+msgid "Voltar ao login"
+msgstr "Back to Timeline"
+
+#: frontend/templates/registration/register.html:4
+msgid "Cadastrar Colaborador"
+msgstr "Register Employee"
+
+#: frontend/templates/registration/register.html:14
+#, fuzzy
+#| msgid "Novo Colaborador"
+msgid "Novo colaborador"
+msgstr "New Employee"
+
+#: frontend/templates/registration/register.html:25
+#: frontend/templates/usuarios/form.html:40
+#: frontend/templates/usuarios/list.html:79
+msgid "Usuário"
+msgstr "Username"
+
+#: frontend/templates/registration/register.html:37
+msgid "Diretor > Gestor > Gerente > Operador"
+msgstr "Director > Manager > Supervisor > Operator"
+
+#: frontend/templates/registration/register.html:77
+#: frontend/templates/usuarios/form.html:72
+#: frontend/templates/usuarios/reset_password.html:47
+msgid "Confirmar senha"
+msgstr "Confirm password"
+
+#: frontend/templates/relatorios/index.html:9
+msgid "Exportação de dados em CSV e PDF"
+msgstr ""
+
+#: frontend/templates/relatorios/index.html:24
+msgid ""
+"Lista completa de colaboradores ativos com dados profissionais e hierarquia."
+msgstr ""
+
+#: frontend/templates/relatorios/index.html:46
+msgid "Projetos ativos com indicadores de alocação e situação contratual."
+msgstr ""
+
+#: frontend/templates/relatorios/index.html:68
+msgid "Colaboradores alocados em projetos com squad, função e centro de custo."
+msgstr "Employees allocated to projects with squad, role and cost center."
+
+#: frontend/templates/relatorios/index.html:90
+msgid "Inventário de notebooks com origem, responsável e localização."
+msgstr ""
+
+#: frontend/templates/relatorios/index.html:107
+#, fuzzy
+#| msgid "Colaboradores no Projeto"
+msgid "Colaboradores por Gestor"
+msgstr "Project Employees"
+
+#: frontend/templates/relatorios/index.html:112
+#, fuzzy
+#| msgid ""
+#| "Colaboradores alocados em projetos com squad, função e centro de custo."
+msgid ""
+"Colaboradores ativos agrupados por gestor direto, com cargo, função e "
+"localidade."
+msgstr "Employees allocated to projects with squad, role and cost center."
+
+#: frontend/templates/relatorios/index.html:129
+#, fuzzy
+#| msgid "Centro de Custo"
+msgid "Centro de Custos"
+msgstr "Cost Center"
+
+#: frontend/templates/relatorios/index.html:134
+msgid ""
+"Histórico completo de alocações por centro de custo — projeto, pessoa, datas "
+"e duração."
+msgstr ""
+
+#: frontend/templates/timeline/colaborador.html:161
+#, fuzzy
+#| msgid "Timeline Colaboradores"
+msgid "Timeline — Colaboradores"
+msgstr "Employees Timeline"
+
+#: frontend/templates/timeline/colaborador.html:170
+msgid "Voltar à Timeline"
+msgstr "Back to Timeline"
+
+#: frontend/templates/timeline/colaborador.html:173
+msgid "Timeline Notebooks"
+msgstr "Notebooks Timeline"
+
+#: frontend/templates/timeline/colaborador.html:181
+msgid "Por Colaborador"
+msgstr "By Employee"
+
+#: frontend/templates/timeline/colaborador.html:185
+msgid "Por Projeto"
+msgstr "By Project"
+
+#: frontend/templates/timeline/colaborador.html:193
+msgid "Nome ou matrícula do colaborador"
+msgstr "Employee name or ID"
+
+#: frontend/templates/timeline/colaborador.html:193
+msgid "Nome do projeto ou cliente"
+msgstr "Project or client name"
+
+#: frontend/templates/timeline/colaborador.html:213
+msgid "Colaboradores encontrados"
+msgstr "Employees found"
+
+#: frontend/templates/timeline/colaborador.html:213
+msgid "Projetos encontrados — clique para ver a timeline"
+msgstr "Projects found — click to view timeline"
+
+#: frontend/templates/timeline/colaborador.html:215
+#, fuzzy
+#| msgid "projeto(s)"
+msgid "resultado(s)"
+msgstr "project(s)"
+
+#: frontend/templates/timeline/colaborador.html:236
+#: frontend/templates/timeline/colaborador.html:244
+msgid "Ver timeline"
+msgstr "View timeline"
+
+#: frontend/templates/timeline/colaborador.html:305
+msgid "Distribuição do Dia de Trabalho"
+msgstr "Daily Work Distribution"
+
+#: frontend/templates/timeline/colaborador.html:381
+msgid "Projeto Atual"
+msgstr "Current Project"
+
+#: frontend/templates/timeline/colaborador.html:395
+msgid "Histórico de Alocações"
+msgstr "Allocation History"
+
+#: frontend/templates/timeline/colaborador.html:397
+msgid "projeto(s)"
+msgstr "project(s)"
+
+#: frontend/templates/timeline/colaborador.html:458
+msgid "Nenhuma alocação registrada."
+msgstr "No allocations recorded."
+
+#: frontend/templates/timeline/colaborador.html:484
+msgid "Total colaboradores"
+msgstr "Total employees"
+
+#: frontend/templates/timeline/colaborador.html:504
+msgid "Colaboradores no Projeto"
+msgstr "Project Employees"
+
+#: frontend/templates/timeline/colaborador.html:553
+#, fuzzy
+#| msgid "Nenhum colaborador alocado neste projeto."
+msgid "Nenhum colaborador neste projeto."
+msgstr "No employees allocated to this project."
+
+#: frontend/templates/timeline/colaborador.html:565
+msgid "Nenhum resultado para"
+msgstr "No results for"
+
+#: frontend/templates/timeline/colaborador.html:566
+msgid "Tente um termo diferente."
+msgstr "Try a different term."
+
+#: frontend/templates/timeline/index.html:10
+#, fuzzy
+#| msgid "Relatório de Alocações Ativas"
+msgid "Rastreabilidade de alocações e ativos"
+msgstr "Active Allocations Report"
+
+#: frontend/templates/timeline/index.html:22
+msgid ""
+"Histórico de alocações por colaborador ou por projeto. Veja trajetórias e "
+"rotatividade."
+msgstr ""
+
+#: frontend/templates/timeline/index.html:24
+#, fuzzy
+#| msgid "Por Colaborador"
+msgid "Por colaborador"
+msgstr "By Employee"
+
+#: frontend/templates/timeline/index.html:25
+#, fuzzy
+#| msgid "Por Projeto"
+msgid "Por projeto"
+msgstr "By Project"
+
+#: frontend/templates/timeline/index.html:36
+msgid ""
+"Rastreabilidade completa de equipamentos. Busque por notebook, colaborador, "
+"cliente ou período."
+msgstr ""
+
+#: frontend/templates/timeline/index.html:38
+msgid "Notebook"
+msgstr "Notebook"
+
+#: frontend/templates/usuarios/confirm_delete.html:3
+#: frontend/templates/usuarios/confirm_delete.html:8
+msgid "Excluir Usuário"
+msgstr "Delete User"
+
+#: frontend/templates/usuarios/confirm_delete.html:24
+msgid "Tem certeza que deseja excluir o usuário"
+msgstr "Are you sure you want to delete user"
+
+#: frontend/templates/usuarios/confirm_delete.html:36
+msgid "Sim, excluir"
+msgstr "Yes, delete"
+
+#: frontend/templates/usuarios/form.html:29
+msgid "Dados de Acesso"
+msgstr "Access Data"
+
+#: frontend/templates/usuarios/form.html:62
+msgid "Conta habilitada (acesso ao sistema)"
+msgstr "Account enabled (system access)"
+
+#: frontend/templates/usuarios/form.html:127
+msgid "Corrija os erros abaixo:"
+msgstr "Fix the errors below:"
+
+#: frontend/templates/usuarios/list.html:3
+#: frontend/templates/usuarios/list.html:9
+msgid "Gestão de Usuários"
+msgstr "User Management"
+
+#: frontend/templates/usuarios/list.html:39
+msgid "Nome, e-mail, usuário, matrícula..."
+msgstr "Name, email, username, ID..."
+
+#: frontend/templates/usuarios/list.html:71
+msgid "Usuários do Sistema"
+msgstr "System Users"
+
+#: frontend/templates/usuarios/list.html:73
+msgid "usuário(s)"
+msgstr "user(s)"
+
+#: frontend/templates/usuarios/list.html:117
+msgid "Habilitado"
+msgstr "Enabled"
+
+#: frontend/templates/usuarios/list.html:121
+msgid "Bloqueado"
+msgstr "Blocked"
+
+#: frontend/templates/usuarios/list.html:146
+msgid "Nenhum usuário encontrado"
+msgstr "No users found"
+
+#: frontend/templates/usuarios/reset_password.html:3
+#: frontend/templates/usuarios/reset_password.html:8
+msgid "Redefinir Senha"
+msgstr "Reset Password"
+
+#: frontend/templates/usuarios/reset_password.html:43
+msgid "Nova senha"
+msgstr "New password"
+
+#: frontend/templates/usuarios/reset_password.html:44
+msgid "Mínimo 8 caracteres"
+msgstr "Minimum 8 characters"
+
+#: frontend/templates/usuarios/reset_password.html:48
+msgid "Repita a senha"
+msgstr "Repeat password"
+
+#: frontend/templates/usuarios/reset_password.html:52
+msgid "Redefinir"
+msgstr "Reset"
+
+#~ msgid "Atualizar"
+#~ msgstr "Update"
+
+#~ msgid "Ação"
+#~ msgstr "Action"
+
+#~ msgid "Bem-vindo de volta"
+#~ msgstr "Welcome back"
+
+#~ msgid ""
+#~ "Controle centralizado de equipes, alocações, contratos e ativos "
+#~ "tecnológicos."
+#~ msgstr ""
+#~ "Centralized control of teams, allocations, contracts and technology "
+#~ "assets."
+
+#~ msgid "Dedicação integral"
+#~ msgstr "Full dedication"
+
+#~ msgid "Exportar CSV"
+#~ msgstr "Export CSV"
+
+#~ msgid "Exportar PDF"
+#~ msgstr "Export PDF"
+
+#~ msgid "Gerado em"
+#~ msgstr "Generated on"
+
+#~ msgid "Jornada completa"
+#~ msgstr "Full day"
+
+#~ msgid "Jornada diária"
+#~ msgstr "Daily workday"
+
+#~ msgid "Jornada diária (8h = 100%)"
+#~ msgstr "Daily workday (8h = 100%)"
+
+#~ msgid "Meio período"
+#~ msgstr "Half day"
+
+#~ msgid "Nenhum colaborador registrado neste projeto."
+#~ msgstr "No employees registered in this project."
+
+#~ msgid "Pat. Cliente"
+#~ msgstr "Pat. Cliente"
+
+#~ msgid "Pat. NTT"
+#~ msgstr "Pat. NTT"
+
+#~ msgid "Tem certeza que deseja excluir"
+#~ msgstr "Are you sure you want to delete"
+
+#~ msgid "Total de registros"
+#~ msgstr "Total records"
+
+#~ msgid "da jornada"
+#~ msgstr "of the workday"
+
+#~ msgid "por dia"
+#~ msgstr "per day"
+
+#~ msgid "Gestão de Colaboradores e Projetos"
+#~ msgstr "Employee and Project Management"
